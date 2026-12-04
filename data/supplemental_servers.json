@@ -90,5 +90,20 @@
     "stars": 1,
     "last_updated": "2026-07-18T19:27:31Z",
     "source": "supplemental"
+  },
+  {
+    "name": "Agentkit MCP",
+    "url": "https://github.com/agikits/agentkit-cli",
+    "description": "Manage and inspect Agentkit agents, knowledge sources, and conversations from an MCP client. The hosted endpoint uses workspace OAuth. The npm package also provides a local stdio server that uses a workspace API key. Read-only tools are available by default.",
+    "category": "developer-tools",
+    "tags": [
+      "agentkit",
+      "agent-management",
+      "knowledge-base",
+      "customer-support"
+    ],
+    "stars": 0,
+    "last_updated": "2026-11-26T01:15:40Z",
+    "source": "supplemental"
   }
 ]
