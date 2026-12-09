@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-08T18:34:48+00:00",
-  "count": 615,
+  "generated_at": "2026-12-09T21:10:47+00:00",
+  "count": 631,
   "servers": [
     {
       "name": "morluto/rea",
@@ -8,8 +8,8 @@
       "description": "Local CLI and MCP server for evidence-backed analysis of shipped native, managed, and JavaScript/Electron applications. Deep native analysis requires separately installed Hopper, Ghidra, or IDA.",
       "category": "security",
       "tags": [],
-      "stars": 493495,
-      "last_updated": "2026-12-08T18:32:28Z",
+      "stars": 494617,
+      "last_updated": "2026-12-09T21:06:41Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -18,7 +18,7 @@
       "description": "MCP tool access to MarkItDown -- a library that converts many file formats (local or remote) to Markdown for LLM consumption.",
       "category": "file-systems",
       "tags": [],
-      "stars": 200400,
+      "stars": 200603,
       "last_updated": "2026-12-03T04:59:30Z",
       "source": "best-of-mcp-servers"
     },
@@ -28,7 +28,7 @@
       "description": "MCP server that exercises all the features of the MCP protocol.",
       "category": "other-tools-and-integrations",
       "tags": [],
-      "stars": 92651,
+      "stars": 92693,
       "last_updated": "2026-12-08T06:32:44Z",
       "source": "best-of-mcp-servers"
     },
@@ -38,8 +38,8 @@
       "description": "Helps agents write and test Storybook stories for UI components.",
       "category": "developer-tools",
       "tags": [],
-      "stars": 91929,
-      "last_updated": "2026-12-08T18:26:12Z",
+      "stars": 91953,
+      "last_updated": "2026-12-09T20:47:54Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -48,8 +48,8 @@
       "description": "Real-time global intelligence dashboard with a remote MCP server (Streamable HTTP, OAuth) for conflict, markets, energy, trade, shipping and cyber data.",
       "category": "search-data-extraction",
       "tags": [],
-      "stars": 91674,
-      "last_updated": "2026-12-08T18:29:32Z",
+      "stars": 91832,
+      "last_updated": "2026-12-09T19:59:45Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -58,8 +58,8 @@
       "description": "Local MCP server and agent skill that researches a topic across Reddit, X, YouTube, TikTok, Hacker News, Polymarket, and the web from the last 30 days and ranks results by real engagement.",
       "category": "search-data-extraction",
       "tags": [],
-      "stars": 82305,
-      "last_updated": "2026-12-08T06:29:35Z",
+      "stars": 82790,
+      "last_updated": "2026-12-09T06:35:59Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -68,8 +68,8 @@
       "description": "Discovery, exploration, reporting and root cause analysis using all observability data, including metrics, logs, systems, containers, processes, and network connections.",
       "category": "monitoring",
       "tags": [],
-      "stars": 81829,
-      "last_updated": "2026-12-08T18:20:52Z",
+      "stars": 81846,
+      "last_updated": "2026-12-09T15:15:47Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -78,8 +78,8 @@
       "description": "Context compression layer for AI agents. Compresses tool outputs, logs, RAG chunks, files, and conversation history before they reach the LLM, with reversible retrieval through MCP tools.",
       "category": "knowledge-and-memory",
       "tags": [],
-      "stars": 81734,
-      "last_updated": "2026-12-08T13:18:02Z",
+      "stars": 81799,
+      "last_updated": "2026-12-09T20:44:41Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -88,8 +88,8 @@
       "description": "Hindsight: long-term memory for AI agents modeled on human memory.",
       "category": "knowledge-and-memory",
       "tags": [],
-      "stars": 66818,
-      "last_updated": "2026-12-08T16:49:48Z",
+      "stars": 68277,
+      "last_updated": "2026-12-09T20:17:52Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -98,8 +98,8 @@
       "description": "Up-to-date code documentation for LLMs and AI code editors.",
       "category": "knowledge-and-memory",
       "tags": [],
-      "stars": 66114,
-      "last_updated": "2026-12-08T16:22:04Z",
+      "stars": 66175,
+      "last_updated": "2026-12-09T15:42:10Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -108,8 +108,8 @@
       "description": "High-performance code intelligence MCP server. Indexes codebases into a persistent knowledge graph — average repo in milliseconds. 66 languages, sub-ms queries, 99% fewer tokens. Single static binary, zero dependencies.\n",
       "category": "developer-tools",
       "tags": [],
-      "stars": 49813,
-      "last_updated": "2026-12-08T18:00:51Z",
+      "stars": 49861,
+      "last_updated": "2026-12-09T20:45:17Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -118,8 +118,8 @@
       "description": "Headless browser for AI and web automation with a built-in MCP server.",
       "category": "browser-automation",
       "tags": [],
-      "stars": 42958,
-      "last_updated": "2026-12-08T12:22:00Z",
+      "stars": 43036,
+      "last_updated": "2026-12-09T15:17:12Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -128,8 +128,8 @@
       "description": "Interact with PostHog analytics, feature flags, error tracking and more.",
       "category": "developer-tools",
       "tags": [],
-      "stars": 41441,
-      "last_updated": "2026-12-08T18:33:34Z",
+      "stars": 41464,
+      "last_updated": "2026-12-09T17:33:24Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -138,8 +138,8 @@
       "description": "Official Microsoft Playwright MCP server, enabling LLMs to interact with web pages through structured accessibility snapshots",
       "category": "browser-automation",
       "tags": [],
-      "stars": 40780,
-      "last_updated": "2026-12-07T22:30:17Z",
+      "stars": 40829,
+      "last_updated": "2026-12-09T19:42:11Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -148,7 +148,7 @@
       "description": "Connect and unify data across various platforms and databases with MindsDB as a single MCP server.",
       "category": "aggregators",
       "tags": [],
-      "stars": 39912,
+      "stars": 39913,
       "last_updated": "2026-11-25T22:13:45Z",
       "source": "best-of-mcp-servers"
     },
@@ -158,7 +158,7 @@
       "description": "Browser automation capabilities using Puppeteer, both support local and remote browser connection.",
       "category": "browser-automation",
       "tags": [],
-      "stars": 39610,
+      "stars": 39611,
       "last_updated": "2026-10-09T01:29:53Z",
       "source": "best-of-mcp-servers"
     },
@@ -168,7 +168,7 @@
       "description": "MCP server for working with Blender",
       "category": "art-and-culture",
       "tags": [],
-      "stars": 37904,
+      "stars": 38067,
       "last_updated": "2026-12-08T05:45:54Z",
       "source": "best-of-mcp-servers"
     },
@@ -178,8 +178,8 @@
       "description": "Draw and edit draw.io diagrams from your project's files on a live browser canvas you can also edit by hand, with version history, undo, AWS, Azure and GCP shape libraries and PNG or SVG export.",
       "category": "architecture-and-design",
       "tags": [],
-      "stars": 37449,
-      "last_updated": "2026-12-08T06:52:47Z",
+      "stars": 37471,
+      "last_updated": "2026-12-09T03:20:18Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -188,8 +188,8 @@
       "description": "Official GitHub server for integration with repository management, PRs, issues, and more.",
       "category": "version-control",
       "tags": [],
-      "stars": 35081,
-      "last_updated": "2026-12-07T14:07:52Z",
+      "stars": 35101,
+      "last_updated": "2026-12-09T18:39:51Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -198,8 +198,8 @@
       "description": "Memory manager for AI apps and Agents using various graph and vector stores and allowing ingestion from 30+ data sources.",
       "category": "knowledge-and-memory",
       "tags": [],
-      "stars": 33894,
-      "last_updated": "2026-12-08T15:30:40Z",
+      "stars": 33908,
+      "last_updated": "2026-12-09T18:12:01Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -208,7 +208,7 @@
       "description": "A fully-featured coding agent that relies on symbolic code operations by using language servers.",
       "category": "coding-agents",
       "tags": [],
-      "stars": 32059,
+      "stars": 32086,
       "last_updated": "2026-12-04T10:19:52Z",
       "source": "best-of-mcp-servers"
     },
@@ -218,8 +218,8 @@
       "description": "A high-level framework for building MCP servers in Python",
       "category": "other-tools-and-integrations",
       "tags": [],
-      "stars": 28905,
-      "last_updated": "2026-12-08T18:20:43Z",
+      "stars": 28922,
+      "last_updated": "2026-12-09T21:03:21Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -228,7 +228,7 @@
       "description": "AI-powered task management system for AI-driven development. Features PRD parsing, task expansion, multi-provider support (Claude, OpenAI, Gemini, Perplexity, xAI), and selective tool loading for optimized context usage.",
       "category": "developer-tools",
       "tags": [],
-      "stars": 28607,
+      "stars": 28615,
       "last_updated": "2026-12-02T00:17:04Z",
       "source": "best-of-mcp-servers"
     },
@@ -238,8 +238,8 @@
       "description": "Automates browser-based workflows using LLMs and computer vision — navigate pages, fill forms, extract data, handle authentication, and automate any website via natural language",
       "category": "browser-automation",
       "tags": [],
-      "stars": 23643,
-      "last_updated": "2026-12-08T18:21:58Z",
+      "stars": 23650,
+      "last_updated": "2026-12-09T19:36:36Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -248,8 +248,8 @@
       "description": "Searches captured screen text and audio history for agent recall through MCP and a local API. Source-available under the Screenpipe Commercial License; configured cloud features can send context off-device. Requires a running Screenpipe recorder and local API authentication.",
       "category": "other-tools-and-integrations",
       "tags": [],
-      "stars": 22707,
-      "last_updated": "2026-12-08T18:03:10Z",
+      "stars": 22721,
+      "last_updated": "2026-12-09T19:26:33Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -258,8 +258,8 @@
       "description": "Run Python code in a secure sandbox via MCP tool calls.",
       "category": "code-execution",
       "tags": [],
-      "stars": 21603,
-      "last_updated": "2026-12-08T18:31:37Z",
+      "stars": 21618,
+      "last_updated": "2026-12-09T21:05:11Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -268,8 +268,8 @@
       "description": "Use 3,000+ pre-built cloud tools, known as Actors, to extract data from websites, e-commerce, social media, search engines, maps, and more",
       "category": "other-tools-and-integrations",
       "tags": [],
-      "stars": 19853,
-      "last_updated": "2026-12-08T15:11:31Z",
+      "stars": 20067,
+      "last_updated": "2026-12-09T20:33:00Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -278,8 +278,8 @@
       "description": "Scan code for security vulnerabilities using Semgrep.",
       "category": "security",
       "tags": [],
-      "stars": 18258,
-      "last_updated": "2026-12-08T00:03:21Z",
+      "stars": 18273,
+      "last_updated": "2026-12-09T21:09:09Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -288,8 +288,8 @@
       "description": "Open source MCP server specializing in easy, fast, and secure tools for Databases.",
       "category": "databases",
       "tags": [],
-      "stars": 17167,
-      "last_updated": "2026-12-08T18:22:00Z",
+      "stars": 17183,
+      "last_updated": "2026-12-09T20:36:58Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -298,7 +298,7 @@
       "description": "Provide coding agents direct access to Figma data to help them one-shot design implementation.",
       "category": "developer-tools",
       "tags": [],
-      "stars": 16411,
+      "stars": 16419,
       "last_updated": "2026-12-08T06:30:42Z",
       "source": "best-of-mcp-servers"
     },
@@ -308,8 +308,8 @@
       "description": "Open-source B2B and marketplace ecommerce platform. New stores include an MCP server for AI agents to manage products, orders, stock, sellers and reports.",
       "category": "other-tools-and-integrations",
       "tags": [],
-      "stars": 15880,
-      "last_updated": "2026-12-08T18:03:10Z",
+      "stars": 15883,
+      "last_updated": "2026-12-09T19:34:56Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -318,7 +318,7 @@
       "description": "Turn docs, GitHub repos, PDFs, videos, Confluence, Notion and Slack/Discord into AI skills and RAG knowledge, exportable to vector databases like Qdrant.",
       "category": "knowledge-and-memory",
       "tags": [],
-      "stars": 15432,
+      "stars": 15454,
       "last_updated": "2026-12-07T16:05:33Z",
       "source": "best-of-mcp-servers"
     },
@@ -328,8 +328,8 @@
       "description": "Remote Storage Access: SFTP, S3, FTP, SMB, NFS, WebDAV, GIT, FTPS, gcloud, azure blob, sharepoint, etc.",
       "category": "file-systems",
       "tags": [],
-      "stars": 14967,
-      "last_updated": "2026-12-03T03:18:45Z",
+      "stars": 14971,
+      "last_updated": "2026-12-09T09:28:38Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -338,8 +338,8 @@
       "description": "Governed multi-database MCP server backed by the Bytebase platform — query, schema change, and permission management across 30+ database engines, with access control, data masking, SQL review, and audit logging enforced at the MCP boundary.",
       "category": "databases",
       "tags": [],
-      "stars": 14777,
-      "last_updated": "2026-12-08T18:02:12Z",
+      "stars": 14778,
+      "last_updated": "2026-12-09T19:50:24Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -348,7 +348,7 @@
       "description": "MCP server for IDA Pro, allowing you to perform binary analysis with AI assistants. This plugin implement decompilation, disassembly and allows you to generate malware analysis reports automatically.",
       "category": "security",
       "tags": [],
-      "stars": 13718,
+      "stars": 13726,
       "last_updated": "2026-12-02T01:21:22Z",
       "source": "best-of-mcp-servers"
     },
@@ -358,8 +358,8 @@
       "description": "Browser automation, testing and bot-detection bypass using SeleniumBase CDP Mode with Chromium, including click-based CAPTCHA solving.",
       "category": "browser-automation",
       "tags": [],
-      "stars": 13318,
-      "last_updated": "2026-12-08T15:17:22Z",
+      "stars": 13317,
+      "last_updated": "2026-12-09T15:49:22Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -368,8 +368,8 @@
       "description": "An MCP server for Inbox Zero. Adds functionality on top of Gmail like finding out which emails you need to reply to or need to follow up on.",
       "category": "communication",
       "tags": [],
-      "stars": 13256,
-      "last_updated": "2026-12-07T18:28:38Z",
+      "stars": 13282,
+      "last_updated": "2026-12-08T21:36:09Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -378,8 +378,8 @@
       "description": "Convex database integration to introspect tables and functions and run one-off queries.",
       "category": "databases",
       "tags": [],
-      "stars": 12840,
-      "last_updated": "2026-12-08T18:07:58Z",
+      "stars": 12846,
+      "last_updated": "2026-12-09T21:05:44Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -388,7 +388,7 @@
       "description": "A Model Context Protocol server for Ghidra that enables LLMs to autonomously reverse engineer applications. Provides tools for decompiling binaries, renaming methods and data, and listing methods, classes, imports, and exports.",
       "category": "security",
       "tags": [],
-      "stars": 12208,
+      "stars": 12213,
       "last_updated": "2026-10-10T20:08:37Z",
       "source": "best-of-mcp-servers"
     },
@@ -398,7 +398,7 @@
       "description": "Connect with 2,500 APIs with 8,000+ prebuilt tools, and manage servers for your users, in your own app.",
       "category": "aggregators",
       "tags": [],
-      "stars": 11810,
+      "stars": 11811,
       "last_updated": "2026-12-07T10:23:05Z",
       "source": "best-of-mcp-servers"
     },
@@ -408,8 +408,8 @@
       "description": "MCP Server for Android/iOS application and device automation, development and app scraping. Simulator/Emulator/Physical devices like iPhone, Google Pixel, Samsung supported.",
       "category": "developer-tools",
       "tags": [],
-      "stars": 11200,
-      "last_updated": "2026-12-06T18:51:08Z",
+      "stars": 11237,
+      "last_updated": "2026-12-09T18:10:15Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -418,7 +418,7 @@
       "description": "A swiss-army-knife that can manage/execute programs and read/write/search/edit code and text files.",
       "category": "command-line",
       "tags": [],
-      "stars": 10577,
+      "stars": 10587,
       "last_updated": "2026-12-04T22:53:28Z",
       "source": "best-of-mcp-servers"
     },
@@ -428,8 +428,8 @@
       "description": "Turn long videos into vertical shorts: moment detection, face-tracked 9:16 reframing, captions, dubbing and publishing to TikTok, Instagram and YouTube.",
       "category": "multimedia-process",
       "tags": [],
-      "stars": 10364,
-      "last_updated": "2026-12-06T14:45:25Z",
+      "stars": 10393,
+      "last_updated": "2026-12-09T18:55:02Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -438,8 +438,8 @@
       "description": "Interactive historical atlas of China that resolves ancient and modern places, classical poetry sites, dynastic boundaries, city administrative genealogies, and historical figure trajectories.",
       "category": "art-and-culture",
       "tags": [],
-      "stars": 10209,
-      "last_updated": "2026-12-08T16:53:38Z",
+      "stars": 10263,
+      "last_updated": "2026-12-09T06:55:32Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -448,8 +448,8 @@
       "description": "AWS MCP servers for seamless integration with AWS services and resources.",
       "category": "cloud-platforms",
       "tags": [],
-      "stars": 10006,
-      "last_updated": "2026-12-08T15:24:10Z",
+      "stars": 10013,
+      "last_updated": "2026-12-09T20:47:50Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -459,7 +459,7 @@
       "category": "databases",
       "tags": [],
       "stars": 9403,
-      "last_updated": "2026-12-08T17:05:19Z",
+      "last_updated": "2026-12-09T19:56:02Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -468,8 +468,8 @@
       "description": "Free, open-source screen recorder and video editor that agents drive over stdio (the desktop app's own executable started with `mcp`): record the screen, trim, zoom, caption, annotate and export demo videos, and add custom WGSL shader effects that export exactly as previewed.",
       "category": "multimedia-process",
       "tags": [],
-      "stars": 9091,
-      "last_updated": "2026-12-07T20:07:39Z",
+      "stars": 9179,
+      "last_updated": "2026-12-09T19:22:56Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -478,8 +478,8 @@
       "description": "Codebase intelligence: indexes a repo into a dependency graph, git history, defect-risk code health, generated docs and architectural decisions. Runs locally.",
       "category": "developer-tools",
       "tags": [],
-      "stars": 8555,
-      "last_updated": "2026-12-08T17:30:07Z",
+      "stars": 8571,
+      "last_updated": "2026-12-09T20:38:25Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -488,7 +488,7 @@
       "description": "gitmcp.io is a generic remote MCP server to connect to ANY GitHub repository or project for documentation",
       "category": "developer-tools",
       "tags": [],
-      "stars": 8542,
+      "stars": 8546,
       "last_updated": "2026-05-08T14:21:24Z",
       "source": "best-of-mcp-servers"
     },
@@ -498,8 +498,8 @@
       "description": "Memory server for agents that reasons over conversations to build a representation of each user and agent, with a hosted MCP server at mcp.honcho.dev and plugins for Claude Code, Codex, Cursor and OpenCode.",
       "category": "knowledge-and-memory",
       "tags": [],
-      "stars": 8430,
-      "last_updated": "2026-12-08T18:31:01Z",
+      "stars": 8444,
+      "last_updated": "2026-12-09T21:01:17Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -508,8 +508,8 @@
       "description": "Official Firecrawl MCP server for web search, scraping, crawling and structured data extraction, with page interaction and an autonomous research agent.",
       "category": "search-data-extraction",
       "tags": [],
-      "stars": 8024,
-      "last_updated": "2026-12-08T15:18:04Z",
+      "stars": 8031,
+      "last_updated": "2026-12-09T20:44:03Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -518,7 +518,7 @@
       "description": "Automate your local Chrome browser",
       "category": "browser-automation",
       "tags": [],
-      "stars": 7466,
+      "stars": 7467,
       "last_updated": "2026-11-12T16:35:15Z",
       "source": "best-of-mcp-servers"
     },
@@ -528,7 +528,7 @@
       "description": "A MCP server for interacting with the Godot game engine, providing tools for editing, running, debugging, and managing scenes in Godot projects.",
       "category": "gaming",
       "tags": [],
-      "stars": 6958,
+      "stars": 6979,
       "last_updated": "2026-04-16T23:37:00Z",
       "source": "best-of-mcp-servers"
     },
@@ -538,7 +538,7 @@
       "description": "Create crafted UI components inspired by the best 21st.dev design engineers.",
       "category": "developer-tools",
       "tags": [],
-      "stars": 6910,
+      "stars": 6926,
       "last_updated": "2026-12-07T23:15:16Z",
       "source": "best-of-mcp-servers"
     },
@@ -548,8 +548,8 @@
       "description": "Identify and remove AI watermarks and provenance metadata (Gemini and Veo marks, SynthID, C2PA, EXIF) in images and video you generated yourself, plus provenance metadata in audio. Runs as `uvx remove-ai-watermarks mcp`.",
       "category": "multimedia-process",
       "tags": [],
-      "stars": 6675,
-      "last_updated": "2026-12-08T18:29:27Z",
+      "stars": 6691,
+      "last_updated": "2026-12-09T21:07:37Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -558,8 +558,8 @@
       "description": "Duplicate code detection with jscpd: check snippets and files for copy/paste duplication against a scanned project before committing.",
       "category": "developer-tools",
       "tags": [],
-      "stars": 6671,
-      "last_updated": "2026-12-08T09:36:36Z",
+      "stars": 6675,
+      "last_updated": "2026-12-09T15:23:37Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -568,8 +568,8 @@
       "description": "Baserow database integration with table search, list, and row create, read, update, and delete capabilities.",
       "category": "databases",
       "tags": [],
-      "stars": 6456,
-      "last_updated": "2026-12-08T18:22:37Z",
+      "stars": 6479,
+      "last_updated": "2026-12-09T19:20:36Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -578,8 +578,8 @@
       "description": "Control the FluxDown multi-protocol download manager (HTTP, FTP, BitTorrent, HLS): add, list, pause, resume and remove downloads and manage queues.",
       "category": "other-tools-and-integrations",
       "tags": [],
-      "stars": 6440,
-      "last_updated": "2026-12-08T07:06:13Z",
+      "stars": 6472,
+      "last_updated": "2026-12-09T12:33:28Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -588,7 +588,7 @@
       "description": "Local agent OS for spec-first AI coding: a replayable, ledger-recorded interview, seed, execute, evaluate and evolve loop that MCP clients can drive.",
       "category": "coding-agents",
       "tags": [],
-      "stars": 6421,
+      "stars": 6426,
       "last_updated": "2026-12-07T14:54:15Z",
       "source": "best-of-mcp-servers"
     },
@@ -598,8 +598,8 @@
       "description": "MCP server for Atlassian products (Confluence and Jira). Supports Confluence Cloud, Jira Cloud, and Jira Server/Data Center. Provides comprehensive tools for searching, reading, creating, and managing content across Atlassian workspaces.",
       "category": "support-and-service-management",
       "tags": [],
-      "stars": 6195,
-      "last_updated": "2026-11-23T01:41:07Z",
+      "stars": 6198,
+      "last_updated": "2026-12-09T17:19:06Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -628,8 +628,8 @@
       "description": "Discovery router for the agent-device CLI: status, install guidance, version-matched help and prompts for iOS, Android, tvOS, macOS and Linux automation.",
       "category": "developer-tools",
       "tags": [],
-      "stars": 5667,
-      "last_updated": "2026-12-08T18:28:25Z",
+      "stars": 5680,
+      "last_updated": "2026-12-09T18:38:05Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -638,8 +638,8 @@
       "description": "Local web search, fetching, crawling, extraction and research, with multi-engine search, local ML reranking, a SQLite cache and JavaScript rendering.",
       "category": "search-data-extraction",
       "tags": [],
-      "stars": 5579,
-      "last_updated": "2026-12-08T18:21:09Z",
+      "stars": 5580,
+      "last_updated": "2026-12-09T18:54:29Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -648,7 +648,7 @@
       "description": "A Model Context Protocol (MCP) server lets AI assistants like Claude use the Exa AI Search API for web searches. This setup allows AI models to get real-time web information in a safe and controlled way.",
       "category": "search-data-extraction",
       "tags": [],
-      "stars": 5313,
+      "stars": 5315,
       "last_updated": "2026-12-02T01:44:22Z",
       "source": "best-of-mcp-servers"
     },
@@ -658,7 +658,7 @@
       "description": "Generates an MCP server, an agent-first Go CLI, and a Claude Code skill for any API, from its official docs, an OpenAPI spec, or a website's undocumented API. Generated CLIs sync to local SQLite for offline search.",
       "category": "developer-tools",
       "tags": [],
-      "stars": 5092,
+      "stars": 5095,
       "last_updated": "2026-12-07T21:30:34Z",
       "source": "best-of-mcp-servers"
     },
@@ -668,8 +668,8 @@
       "description": "Local-first AI memory: a semantic knowledge graph of Markdown files that humans and LLMs both read and write, with optional cloud sync and team workspaces.",
       "category": "knowledge-and-memory",
       "tags": [],
-      "stars": 4885,
-      "last_updated": "2026-12-08T18:16:49Z",
+      "stars": 4893,
+      "last_updated": "2026-12-09T03:09:53Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -678,7 +678,7 @@
       "description": "MCP Server for Unity Editor and for a game made with Unity",
       "category": "gaming",
       "tags": [],
-      "stars": 4804,
+      "stars": 4820,
       "last_updated": "2026-12-03T00:59:53Z",
       "source": "best-of-mcp-servers"
     },
@@ -688,8 +688,8 @@
       "description": "MCP server integration for DaVinci Resolve providing powerful tools for video editing, color grading, media management, and project control",
       "category": "art-and-culture",
       "tags": [],
-      "stars": 4661,
-      "last_updated": "2026-12-08T00:48:45Z",
+      "stars": 4683,
+      "last_updated": "2026-12-09T12:54:45Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -698,7 +698,7 @@
       "description": "Interacting with Obsidian via REST API",
       "category": "other-tools-and-integrations",
       "tags": [],
-      "stars": 4570,
+      "stars": 4574,
       "last_updated": "2026-08-31T11:49:01Z",
       "source": "best-of-mcp-servers"
     },
@@ -708,7 +708,7 @@
       "description": "Integration with Cloudflare services including Workers, KV, R2, and D1",
       "category": "cloud-platforms",
       "tags": [],
-      "stars": 4522,
+      "stars": 4524,
       "last_updated": "2026-10-22T15:21:16Z",
       "source": "best-of-mcp-servers"
     },
@@ -718,8 +718,8 @@
       "description": "An MCP server that indexes local code into a graph database to provide context to AI assistants with a graphical code visualizations for humans.",
       "category": "coding-agents",
       "tags": [],
-      "stars": 4474,
-      "last_updated": "2026-12-07T18:03:16Z",
+      "stars": 4478,
+      "last_updated": "2026-12-09T10:39:52Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -738,18 +738,8 @@
       "description": "An Excel manipulation server providing workbook creation, data operations, formatting, and advanced features (charts, pivot tables, formulae).",
       "category": "developer-tools",
       "tags": [],
-      "stars": 4412,
-      "last_updated": "2026-12-08T15:54:20Z",
-      "source": "best-of-mcp-servers"
-    },
-    {
-      "name": "nowork-studio/notfair-plugin",
-      "url": "https://github.com/nowork-studio/notfair-plugin",
-      "description": "NotFair Google Ads MCP server. Connects Claude and AI agents to a Google Ads account: diagnose campaign performance (CPA, ROAS, search-term waste, quality scores), recommend optimizations (bids, budgets, negatives, ad copy), and execute approved changes via the Google Ads API with a built-in human-approval gate.",
-      "category": "marketing",
-      "tags": [],
-      "stars": 4382,
-      "last_updated": "2026-12-01T18:31:56Z",
+      "stars": 4415,
+      "last_updated": "2026-12-09T19:33:32Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -758,8 +748,18 @@
       "description": "Query Kubernetes cluster topology, resources, events, logs and Helm/GitOps state across clusters via Radar, a Kubernetes visibility tool.",
       "category": "developer-tools",
       "tags": [],
-      "stars": 4382,
-      "last_updated": "2026-12-08T14:33:20Z",
+      "stars": 4391,
+      "last_updated": "2026-12-09T20:18:16Z",
+      "source": "best-of-mcp-servers"
+    },
+    {
+      "name": "nowork-studio/notfair-plugin",
+      "url": "https://github.com/nowork-studio/notfair-plugin",
+      "description": "NotFair Google Ads MCP server. Connects Claude and AI agents to a Google Ads account: diagnose campaign performance (CPA, ROAS, search-term waste, quality scores), recommend optimizations (bids, budgets, negatives, ad copy), and execute approved changes via the Google Ads API with a built-in human-approval gate.",
+      "category": "marketing",
+      "tags": [],
+      "stars": 4388,
+      "last_updated": "2026-12-08T21:54:13Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -768,8 +768,8 @@
       "description": "Gives agents JSON reads for websites that have no API. It learns a site's own requests, replays them over plain HTTP when it can, falls back to a browser when it has to, and can repair an operation when the site changes. Ships 114 sites and 323 read operations, and runs locally over stdio.",
       "category": "search-data-extraction",
       "tags": [],
-      "stars": 4333,
-      "last_updated": "2026-12-07T01:07:40Z",
+      "stars": 4361,
+      "last_updated": "2026-12-09T20:55:59Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -798,8 +798,8 @@
       "description": "Zero-dependency, token-efficient universal database MCP server for PostgreSQL, MySQL, SQL Server, MariaDB, and SQLite — one connection string, stdio and HTTP transports.",
       "category": "databases",
       "tags": [],
-      "stars": 4096,
-      "last_updated": "2026-12-08T09:17:17Z",
+      "stars": 4108,
+      "last_updated": "2026-12-09T13:39:40Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -808,8 +808,8 @@
       "description": "Access Azure services including Storage, Cosmos DB and Azure Monitor.",
       "category": "other-tools-and-integrations",
       "tags": [],
-      "stars": 3922,
-      "last_updated": "2026-12-08T18:09:13Z",
+      "stars": 3923,
+      "last_updated": "2026-12-09T21:01:58Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -828,8 +828,8 @@
       "description": "Search dashboards, investigate incidents and query datasources in your Grafana instance",
       "category": "monitoring",
       "tags": [],
-      "stars": 3742,
-      "last_updated": "2026-12-08T17:03:05Z",
+      "stars": 3747,
+      "last_updated": "2026-12-09T15:14:54Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -838,8 +838,8 @@
       "description": "Comprehensive Google Workspace MCP server with full support for Google Calendar, Drive, Gmail, and Docs, Forms, Chats, Slides and Sheets over stdio, Streamable HTTP and SSE transports.",
       "category": "workplace-and-productivity",
       "tags": [],
-      "stars": 3645,
-      "last_updated": "2026-12-06T18:33:40Z",
+      "stars": 3647,
+      "last_updated": "2026-12-08T23:00:15Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -858,7 +858,7 @@
       "description": "Automate browser interactions in the cloud (e.g. web navigation, data extraction, form filling, and more)",
       "category": "browser-automation",
       "tags": [],
-      "stars": 3395,
+      "stars": 3396,
       "last_updated": "2026-07-20T21:48:14Z",
       "source": "best-of-mcp-servers"
     },
@@ -868,8 +868,8 @@
       "description": "Connect AI agents to 600+ integrations with a single interface - OAuth, scaling, and monitoring included",
       "category": "other-tools-and-integrations",
       "tags": [],
-      "stars": 3385,
-      "last_updated": "2026-12-08T13:54:22Z",
+      "stars": 3388,
+      "last_updated": "2026-12-09T17:37:54Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -878,7 +878,7 @@
       "description": "Search ArXiv research papers",
       "category": "search-data-extraction",
       "tags": [],
-      "stars": 3333,
+      "stars": 3335,
       "last_updated": "2026-11-14T17:47:28Z",
       "source": "best-of-mcp-servers"
     },
@@ -888,8 +888,8 @@
       "description": "A high-level framework for building MCP servers in TypeScript",
       "category": "other-tools-and-integrations",
       "tags": [],
-      "stars": 3290,
-      "last_updated": "2026-12-08T02:02:23Z",
+      "stars": 3292,
+      "last_updated": "2026-12-09T00:33:27Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -898,8 +898,8 @@
       "description": "Local-first MCP server and CLI that keeps a persistent, Git-versioned index of the whole codebase and database schema, written by the coding agent and flagged when the code drifts, so Claude Code, Codex, Cursor and opencode start each task with the full system in view.",
       "category": "developer-tools",
       "tags": [],
-      "stars": 3264,
-      "last_updated": "2026-12-08T18:24:27Z",
+      "stars": 3275,
+      "last_updated": "2026-12-09T15:29:04Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -918,7 +918,7 @@
       "description": "MCP server that gives AI assistants seamless access to shadcn/ui v4 components, blocks, demos, and metadata.",
       "category": "developer-tools",
       "tags": [],
-      "stars": 3118,
+      "stars": 3120,
       "last_updated": "2026-10-03T15:17:41Z",
       "source": "best-of-mcp-servers"
     },
@@ -928,7 +928,7 @@
       "description": "JADX-AI-MCP is a plugin and MCP Server for the JADX decompiler that integrates directly with Model Context Protocol (MCP) to provide live reverse engineering support with LLMs like Claude.",
       "category": "security",
       "tags": [],
-      "stars": 3095,
+      "stars": 3100,
       "last_updated": "2026-12-01T06:23:21Z",
       "source": "best-of-mcp-servers"
     },
@@ -938,8 +938,8 @@
       "description": "Official Supabase MCP server to connect AI assistants directly with your Supabase project and allows them to perform tasks like managing tables, fetching config, and querying data.",
       "category": "databases",
       "tags": [],
-      "stars": 3043,
-      "last_updated": "2026-12-08T14:23:06Z",
+      "stars": 3045,
+      "last_updated": "2026-12-09T20:15:35Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -948,7 +948,7 @@
       "description": "An MCP server to convert almost any file or web content into Markdown",
       "category": "data-science-tools",
       "tags": [],
-      "stars": 3009,
+      "stars": 3010,
       "last_updated": "2026-12-07T05:53:44Z",
       "source": "best-of-mcp-servers"
     },
@@ -958,7 +958,7 @@
       "description": "AST/tree-sitter code search MCP server that indexes a codebase and returns compact, relevant snippets to reduce coding-agent context usage.",
       "category": "coding-agents",
       "tags": [],
-      "stars": 3007,
+      "stars": 3009,
       "last_updated": "2026-12-07T06:38:41Z",
       "source": "best-of-mcp-servers"
     },
@@ -968,8 +968,8 @@
       "description": "Self-hosted Markdown knowledge base with a web UI: search, read, create, edit, tag and template notes.",
       "category": "knowledge-and-memory",
       "tags": [],
-      "stars": 2899,
-      "last_updated": "2026-12-08T18:27:06Z",
+      "stars": 2898,
+      "last_updated": "2026-12-09T20:58:50Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -978,7 +978,7 @@
       "description": "Discover, extract, and interact with the web - one interface powering automated access across the public internet.",
       "category": "search-data-extraction",
       "tags": [],
-      "stars": 2803,
+      "stars": 2805,
       "last_updated": "2026-12-08T06:59:07Z",
       "source": "best-of-mcp-servers"
     },
@@ -988,7 +988,7 @@
       "description": "Cross-device clipboard manager: search synced clipboard history, read OCR text from copied images and add new clipboard items.",
       "category": "workplace-and-productivity",
       "tags": [],
-      "stars": 2769,
+      "stars": 2772,
       "last_updated": "2026-12-08T11:10:26Z",
       "source": "best-of-mcp-servers"
     },
@@ -998,7 +998,7 @@
       "description": "MetaMCP is the one unified middleware MCP server that manages your MCP connections with GUI.",
       "category": "aggregators",
       "tags": [],
-      "stars": 2760,
+      "stars": 2761,
       "last_updated": "2026-11-12T03:16:39Z",
       "source": "best-of-mcp-servers"
     },
@@ -1008,8 +1008,8 @@
       "description": "Semiotic React data visualization: suggest charts for a dataset, render validated configs to SVG, diagnose anti-patterns and fetch component schemas.",
       "category": "data-visualization",
       "tags": [],
-      "stars": 2721,
-      "last_updated": "2026-12-08T13:52:28Z",
+      "stars": 2722,
+      "last_updated": "2026-12-09T20:00:51Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -1018,8 +1018,8 @@
       "description": "Universal memory agent for AI: provides semantic search, namespace management, text/vector operations and RAG for local or remote environments.",
       "category": "knowledge-and-memory",
       "tags": [],
-      "stars": 2511,
-      "last_updated": "2026-12-07T21:24:53Z",
+      "stars": 2519,
+      "last_updated": "2026-12-09T20:25:08Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -1028,7 +1028,7 @@
       "description": "Web scraping, crawling, extraction, summarization, diffing and research, using TLS fingerprinting to bypass anti-bot checks without a browser.",
       "category": "other-tools-and-integrations",
       "tags": [],
-      "stars": 2479,
+      "stars": 2480,
       "last_updated": "2026-12-08T12:37:04Z",
       "source": "best-of-mcp-servers"
     },
@@ -1038,8 +1038,8 @@
       "description": "BOSS Zhipin recruitment workflow: job search, benefits filtering, recruiter messaging, pipeline tracking and resume optimization.",
       "category": "workplace-and-productivity",
       "tags": [],
-      "stars": 2346,
-      "last_updated": "2026-12-08T17:38:26Z",
+      "stars": 2350,
+      "last_updated": "2026-12-09T16:04:12Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -1048,8 +1048,8 @@
       "description": "powerful Kubernetes MCP server with additional support for OpenShift. Besides providing CRUD operations for **any** Kubernetes resource, this server provides specialized tools to interact with your cluster.",
       "category": "cloud-platforms",
       "tags": [],
-      "stars": 2309,
-      "last_updated": "2026-12-08T18:12:31Z",
+      "stars": 2313,
+      "last_updated": "2026-12-09T21:05:25Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -1058,8 +1058,8 @@
       "description": "Beelzebub is a honeypot framework that lets you build honeypot tools using MCP. Its purpose is to detect prompt injection or malicious agent behavior. The underlying idea is to provide the agent with tools it would never use in its normal work.",
       "category": "security",
       "tags": [],
-      "stars": 2289,
-      "last_updated": "2026-12-08T17:43:20Z",
+      "stars": 2291,
+      "last_updated": "2026-12-09T09:13:53Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -1078,18 +1078,8 @@
       "description": "MySQL database integration in NodeJS with configurable access controls and schema inspection",
       "category": "databases",
       "tags": [],
-      "stars": 2235,
+      "stars": 2237,
       "last_updated": "2026-07-27T13:36:52Z",
-      "source": "best-of-mcp-servers"
-    },
-    {
-      "name": "doobidoo/mcp-memory-service",
-      "url": "https://github.com/doobidoo/mcp-memory-service",
-      "description": "Memory service with semantic search, persistent storage and autonomous memory consolidation.",
-      "category": "knowledge-and-memory",
-      "tags": [],
-      "stars": 2198,
-      "last_updated": "2026-12-08T13:23:27Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -1098,8 +1088,18 @@
       "description": "Telegram API integration for accessing user data, managing dialogs (chats, channels, groups), retrieving messages, sending messages and handling read status.",
       "category": "communication",
       "tags": [],
-      "stars": 2195,
-      "last_updated": "2026-12-08T18:21:56Z",
+      "stars": 2208,
+      "last_updated": "2026-12-09T20:12:18Z",
+      "source": "best-of-mcp-servers"
+    },
+    {
+      "name": "doobidoo/mcp-memory-service",
+      "url": "https://github.com/doobidoo/mcp-memory-service",
+      "description": "Memory service with semantic search, persistent storage and autonomous memory consolidation.",
+      "category": "knowledge-and-memory",
+      "tags": [],
+      "stars": 2202,
+      "last_updated": "2026-12-09T20:20:08Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -1108,8 +1108,8 @@
       "description": "Search-first runtime reverse-engineering workspace for AI agents: 735 tools across 36 domains covering cross-domain correlation, V8/WASM inspection, native memory scanning, Unicorn JNI emulation, and Frida bridges with a 3K-token profile ladder.",
       "category": "security",
       "tags": [],
-      "stars": 2146,
-      "last_updated": "2026-12-06T02:37:17Z",
+      "stars": 2148,
+      "last_updated": "2026-12-09T13:33:15Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -1118,8 +1118,18 @@
       "description": "GitLab REST/GraphQL API: projects, merge requests, issues, pipelines, wikis, releases and more, for gitlab.com or self-hosted instances.",
       "category": "version-control",
       "tags": [],
-      "stars": 2142,
-      "last_updated": "2026-12-08T16:30:32Z",
+      "stars": 2144,
+      "last_updated": "2026-12-09T12:54:06Z",
+      "source": "best-of-mcp-servers"
+    },
+    {
+      "name": "Get-Concord-AI/concord-mcp",
+      "url": "https://github.com/Get-Concord-AI/concord-mcp",
+      "description": "Communication and shared work state across coding agent harnesses: live messages, scope claims before editing, preserved decisions and evidence handoffs.",
+      "category": "coding-agents",
+      "tags": [],
+      "stars": 2030,
+      "last_updated": "2026-12-08T16:57:42Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -1138,18 +1148,8 @@
       "description": "Valkey and Redis observability: query real-time metrics, analyze slow commands, detect hot keys and investigate performance issues.",
       "category": "developer-tools",
       "tags": [],
-      "stars": 2012,
-      "last_updated": "2026-12-08T18:01:13Z",
-      "source": "best-of-mcp-servers"
-    },
-    {
-      "name": "Get-Concord-AI/concord-mcp",
-      "url": "https://github.com/Get-Concord-AI/concord-mcp",
-      "description": "Communication and shared work state across coding agent harnesses: live messages, scope claims before editing, preserved decisions and evidence handoffs.",
-      "category": "coding-agents",
-      "tags": [],
-      "stars": 1988,
-      "last_updated": "2026-12-08T16:57:42Z",
+      "stars": 2013,
+      "last_updated": "2026-12-09T18:16:25Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -1158,8 +1158,8 @@
       "description": "Open-source CRM your AI agents can read and update: companies, people, opportunities, tasks, notes and custom fields. Hosted MCP server at mcp.relaticle.com with OAuth, or self-host with Docker.",
       "category": "customer-data-platforms",
       "tags": [],
-      "stars": 1965,
-      "last_updated": "2026-12-08T10:26:29Z",
+      "stars": 1969,
+      "last_updated": "2026-12-09T17:46:38Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -1168,7 +1168,7 @@
       "description": "Web search using free multi-engine search (NO API KEYS REQUIRED) — Supports Bing, Baidu, DuckDuckGo, Brave, Exa, and CSDN.",
       "category": "search-data-extraction",
       "tags": [],
-      "stars": 1944,
+      "stars": 1945,
       "last_updated": "2026-11-14T05:58:59Z",
       "source": "best-of-mcp-servers"
     },
@@ -1178,8 +1178,8 @@
       "description": "A JavaScript-driven M5Stack-embedded super-kawaii robot with MCP server functionality for AI-controlled interactions and emotions.",
       "category": "embedded-system",
       "tags": [],
-      "stars": 1930,
-      "last_updated": "2026-12-08T14:15:23Z",
+      "stars": 1934,
+      "last_updated": "2026-12-09T16:23:13Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -1188,8 +1188,18 @@
       "description": "The most powerful MCP server for Slack Workspaces.",
       "category": "communication",
       "tags": [],
-      "stars": 1920,
+      "stars": 1924,
       "last_updated": "2026-07-16T17:14:22Z",
+      "source": "best-of-mcp-servers"
+    },
+    {
+      "name": "ffroliva/gflow-cli",
+      "url": "https://github.com/ffroliva/gflow-cli",
+      "description": "Drive Google Flow with your Google account: Veo text-to-video, image-to-video and clip extension, Imagen text-to-image, reusable characters and scenes.",
+      "category": "multimedia-process",
+      "tags": [],
+      "stars": 1876,
+      "last_updated": "2026-12-09T15:02:16Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -1198,7 +1208,7 @@
       "description": "AI image generation & editing MCP server with 1,500+ curated prompt library, smart prompt enhancement, and multi-provider routing (local ComfyUI, MeiGen Cloud, OpenAI-compatible APIs).",
       "category": "art-and-culture",
       "tags": [],
-      "stars": 1821,
+      "stars": 1823,
       "last_updated": "2026-11-17T10:29:18Z",
       "source": "best-of-mcp-servers"
     },
@@ -1208,8 +1218,18 @@
       "description": "Query more than 40 apps with one binary using SQL. It can also connect to your PostgreSQL, MySQL, or SQLite compatible database. Local-first and private by design.",
       "category": "aggregators",
       "tags": [],
-      "stars": 1796,
+      "stars": 1797,
       "last_updated": "2026-10-08T18:53:36Z",
+      "source": "best-of-mcp-servers"
+    },
+    {
+      "name": "vshulcz/deja-vu",
+      "url": "https://github.com/vshulcz/deja-vu",
+      "description": "Local memory over session histories from Claude Code, Codex CLI and opencode: lexical search, session-start auto-recall, secret redaction and SSH sync.",
+      "category": "knowledge-and-memory",
+      "tags": [],
+      "stars": 1778,
+      "last_updated": "2026-12-09T20:24:48Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -1219,27 +1239,7 @@
       "category": "aggregators",
       "tags": [],
       "stars": 1775,
-      "last_updated": "2026-12-08T18:09:31Z",
-      "source": "best-of-mcp-servers"
-    },
-    {
-      "name": "vshulcz/deja-vu",
-      "url": "https://github.com/vshulcz/deja-vu",
-      "description": "Local memory over session histories from Claude Code, Codex CLI and opencode: lexical search, session-start auto-recall, secret redaction and SSH sync.",
-      "category": "knowledge-and-memory",
-      "tags": [],
-      "stars": 1767,
-      "last_updated": "2026-12-08T16:12:19Z",
-      "source": "best-of-mcp-servers"
-    },
-    {
-      "name": "ffroliva/gflow-cli",
-      "url": "https://github.com/ffroliva/gflow-cli",
-      "description": "Drive Google Flow with your Google account: Veo text-to-video, image-to-video and clip extension, Imagen text-to-image, reusable characters and scenes.",
-      "category": "multimedia-process",
-      "tags": [],
-      "stars": 1763,
-      "last_updated": "2026-12-08T15:23:53Z",
+      "last_updated": "2026-12-09T20:55:35Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -1248,7 +1248,7 @@
       "description": "Universal AI bridge for Obsidian vaults using MCP. Provides safe read/write access to notes with 11 comprehensive methods for vault operations including search, batch operations, tag management, and frontmatter handling. Works with Claude, ChatGPT, and any MCP-compatible AI assistant.",
       "category": "knowledge-and-memory",
       "tags": [],
-      "stars": 1743,
+      "stars": 1748,
       "last_updated": "2026-12-01T18:10:28Z",
       "source": "best-of-mcp-servers"
     },
@@ -1258,7 +1258,7 @@
       "description": "Draw cloud architecture diagrams with the official AWS, Azure and GCP icons from a plain description, a JSON graph or Terraform code, with VPC, subnet and zone grouping. PNG, SVG and editable draw.io output.",
       "category": "architecture-and-design",
       "tags": [],
-      "stars": 1705,
+      "stars": 1707,
       "last_updated": "2026-12-03T23:42:03Z",
       "source": "best-of-mcp-servers"
     },
@@ -1268,8 +1268,8 @@
       "description": "Bidirectional Figma bridge: turn selections into framework-aware code reusing your components and tokens, or create frames, text, styles, variables and screens.",
       "category": "architecture-and-design",
       "tags": [],
-      "stars": 1680,
-      "last_updated": "2026-12-08T18:03:28Z",
+      "stars": 1687,
+      "last_updated": "2026-12-09T09:15:36Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -1288,7 +1288,7 @@
       "description": "Self-hosted MCP Server registry for enterprise AI Agents",
       "category": "aggregators",
       "tags": [],
-      "stars": 1649,
+      "stars": 1650,
       "last_updated": "2026-11-29T16:11:13Z",
       "source": "best-of-mcp-servers"
     },
@@ -1298,8 +1298,8 @@
       "description": "Web search capabilities using Brave's Search API",
       "category": "search-data-extraction",
       "tags": [],
-      "stars": 1623,
-      "last_updated": "2026-12-08T14:58:43Z",
+      "stars": 1624,
+      "last_updated": "2026-12-09T16:15:52Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -1308,7 +1308,7 @@
       "description": "Typescript implementation of Kubernetes cluster operations for pods, deployments, services.",
       "category": "cloud-platforms",
       "tags": [],
-      "stars": 1616,
+      "stars": 1619,
       "last_updated": "2026-12-07T05:14:25Z",
       "source": "best-of-mcp-servers"
     },
@@ -1318,7 +1318,7 @@
       "description": "Coding agent with basic read, write and command line tools.",
       "category": "coding-agents",
       "tags": [],
-      "stars": 1603,
+      "stars": 1604,
       "last_updated": "2025-12-25T02:10:23Z",
       "source": "best-of-mcp-servers"
     },
@@ -1328,7 +1328,7 @@
       "description": "Web search using DuckDuckGo",
       "category": "search-data-extraction",
       "tags": [],
-      "stars": 1601,
+      "stars": 1602,
       "last_updated": "2026-09-04T18:31:25Z",
       "source": "best-of-mcp-servers"
     },
@@ -1338,7 +1338,7 @@
       "description": "A Qdrant MCP server",
       "category": "databases",
       "tags": [],
-      "stars": 1585,
+      "stars": 1586,
       "last_updated": "2026-12-04T00:13:00Z",
       "source": "best-of-mcp-servers"
     },
@@ -1348,8 +1348,8 @@
       "description": "The official Terraform MCP Server seamlessly integrates with the Terraform ecosystem, enabling provider discovery, module analysis, and direct Registry API integration for advanced Infrastructure as Code workflows.",
       "category": "cloud-platforms",
       "tags": [],
-      "stars": 1564,
-      "last_updated": "2026-12-08T17:46:45Z",
+      "stars": 1565,
+      "last_updated": "2026-12-09T18:54:55Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -1358,8 +1358,8 @@
       "description": "The ROS MCP Server supports robot control by converting user-issued natural language commands into ROS or ROS2 control commands.",
       "category": "developer-tools",
       "tags": [],
-      "stars": 1553,
-      "last_updated": "2026-12-07T21:11:01Z",
+      "stars": 1558,
+      "last_updated": "2026-12-08T19:54:14Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -1368,7 +1368,7 @@
       "description": "Complete voice interaction server supporting speech-to-text, text-to-speech, and real-time voice conversations through local microphone, OpenAI-compatible APIs, and LiveKit integration",
       "category": "text-to-speech",
       "tags": [],
-      "stars": 1503,
+      "stars": 1507,
       "last_updated": "2026-12-07T13:10:24Z",
       "source": "best-of-mcp-servers"
     },
@@ -1378,7 +1378,7 @@
       "description": "MySQL database integration with configurable access controls, schema inspection, and comprehensive security guidelines",
       "category": "databases",
       "tags": [],
-      "stars": 1426,
+      "stars": 1427,
       "last_updated": "2026-10-28T19:14:33Z",
       "source": "best-of-mcp-servers"
     },
@@ -1419,7 +1419,7 @@
       "category": "search-data-extraction",
       "tags": [],
       "stars": 1368,
-      "last_updated": "2026-12-08T12:43:58Z",
+      "last_updated": "2026-12-09T10:59:31Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -1428,8 +1428,8 @@
       "description": "Model Context Protocol (MCP) Server for Jupyter.",
       "category": "data-science-tools",
       "tags": [],
-      "stars": 1337,
-      "last_updated": "2026-12-08T11:24:01Z",
+      "stars": 1341,
+      "last_updated": "2026-12-09T08:46:09Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -1448,7 +1448,7 @@
       "description": "Exposes recorded coding-agent runs so an agent can answer why an earlier run did something, replay it offline, or fork it from a checkpoint onto a different model.",
       "category": "coding-agents",
       "tags": [],
-      "stars": 1289,
+      "stars": 1297,
       "last_updated": "2026-10-01T09:18:56Z",
       "source": "best-of-mcp-servers"
     },
@@ -1458,8 +1458,8 @@
       "description": "Built-in MCP server for ArcadeDB, a multi-model database (graph, document, key-value, time-series, vector) with SQL, Cypher, Gremlin, and MongoDB QL support.",
       "category": "databases",
       "tags": [],
-      "stars": 1280,
-      "last_updated": "2026-12-08T18:30:53Z",
+      "stars": 1284,
+      "last_updated": "2026-12-09T21:03:24Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -1488,8 +1488,8 @@
       "description": "Deterministic orchestrator for CLI coding agents such as Claude Code, Codex and Aider, with per-agent git worktrees, an audit trail and cost-aware routing.",
       "category": "coding-agents",
       "tags": [],
-      "stars": 1219,
-      "last_updated": "2026-12-08T16:02:42Z",
+      "stars": 1220,
+      "last_updated": "2026-12-09T20:59:33Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -1498,8 +1498,8 @@
       "description": "MCP server that connects to Microsoft Office and the whole Microsoft 365 suite using Graph API (including Outlook, mail, files, Excel, calendar)",
       "category": "communication",
       "tags": [],
-      "stars": 1203,
-      "last_updated": "2026-12-07T08:45:13Z",
+      "stars": 1205,
+      "last_updated": "2026-12-09T10:08:01Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -1508,8 +1508,8 @@
       "description": "One-stop backend services for WeChat Mini-Programs and full-stack apps. Provides specialized MCP tools for serverless cloud functions, databases, and one-click deployment to production with China market access through WeChat ecosystem.",
       "category": "cloud-platforms",
       "tags": [],
-      "stars": 1176,
-      "last_updated": "2026-12-08T13:34:53Z",
+      "stars": 1177,
+      "last_updated": "2026-12-09T15:17:55Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -1518,7 +1518,7 @@
       "description": "MCP server using the Aseprite API to create pixel art",
       "category": "art-and-culture",
       "tags": [],
-      "stars": 1141,
+      "stars": 1146,
       "last_updated": "2026-11-29T21:48:09Z",
       "source": "best-of-mcp-servers"
     },
@@ -1528,7 +1528,7 @@
       "description": "vet-mcp checks open source packages—like those suggested by AI coding tools—for vulnerabilities and malicious code. It supports npm and PyPI, and runs locally via Docker or as a standalone binary for fast, automated vetting.",
       "category": "security",
       "tags": [],
-      "stars": 1126,
+      "stars": 1125,
       "last_updated": "2026-12-08T05:09:08Z",
       "source": "best-of-mcp-servers"
     },
@@ -1538,8 +1538,18 @@
       "description": "Any file to clean Markdown for AI agents: PDF, DOCX, PPTX, XLSX/CSV, EPUB, HTML/URLs, images (OCR) and audio/video metadata, with read, search and inspect tools. Local Rust binary, no API key. Formerly pdf-reader-mcp.",
       "category": "file-systems",
       "tags": [],
-      "stars": 1090,
+      "stars": 1091,
       "last_updated": "2026-11-30T16:05:42Z",
+      "source": "best-of-mcp-servers"
+    },
+    {
+      "name": "Kentucky-ai/opentakeoff",
+      "url": "https://github.com/Kentucky-ai/opentakeoff",
+      "description": "Construction plan takeoff: load plan PDFs, read title blocks, set drawing scale, trace rooms and export quantities like square footage and linear feet.",
+      "category": "architecture-and-design",
+      "tags": [],
+      "stars": 1090,
+      "last_updated": "2026-12-09T18:41:49Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -1550,16 +1560,6 @@
       "tags": [],
       "stars": 1088,
       "last_updated": "2026-12-01T10:53:57Z",
-      "source": "best-of-mcp-servers"
-    },
-    {
-      "name": "Kentucky-ai/opentakeoff",
-      "url": "https://github.com/Kentucky-ai/opentakeoff",
-      "description": "Construction plan takeoff: load plan PDFs, read title blocks, set drawing scale, trace rooms and export quantities like square footage and linear feet.",
-      "category": "architecture-and-design",
-      "tags": [],
-      "stars": 1075,
-      "last_updated": "2026-12-08T18:18:58Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -1578,7 +1578,7 @@
       "description": "A Model Context Protocol server for interacting with Google Sheets. This server provides tools to create, read, update, and manage spreadsheets through the Google Sheets API.",
       "category": "databases",
       "tags": [],
-      "stars": 1027,
+      "stars": 1026,
       "last_updated": "2026-05-14T21:12:23Z",
       "source": "best-of-mcp-servers"
     },
@@ -1599,7 +1599,7 @@
       "category": "monitoring",
       "tags": [],
       "stars": 989,
-      "last_updated": "2026-12-08T18:29:52Z",
+      "last_updated": "2026-12-09T21:05:02Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -1608,8 +1608,8 @@
       "description": "Automate the Excel app on Windows: Power Query, DAX, VBA, PivotTables, tables, charts, ranges and formatting.",
       "category": "developer-tools",
       "tags": [],
-      "stars": 987,
-      "last_updated": "2026-12-08T13:10:03Z",
+      "stars": 989,
+      "last_updated": "2026-12-09T14:47:27Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -1618,8 +1618,8 @@
       "description": "AI-powered developer assistant that enables advanced research, analysis and discovery across GitHub and NPM realms in realtime.",
       "category": "developer-tools",
       "tags": [],
-      "stars": 979,
-      "last_updated": "2026-12-06T10:13:11Z",
+      "stars": 981,
+      "last_updated": "2026-12-09T13:03:18Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -1628,7 +1628,7 @@
       "description": "A Model Context Protocol (MCP) server for Kubernetes that enables AI assistants like Claude, Cursor, and others to interact with Kubernetes clusters through natural language.",
       "category": "cloud-platforms",
       "tags": [],
-      "stars": 973,
+      "stars": 975,
       "last_updated": "2026-10-22T16:13:23Z",
       "source": "best-of-mcp-servers"
     },
@@ -1638,18 +1638,8 @@
       "description": "Dead code detection, security scanning, and code quality analysis for Python, TypeScript, and Go. 98% recall with fewer false positives than Vulture. Includes AI-powered remediation.",
       "category": "security",
       "tags": [],
-      "stars": 962,
-      "last_updated": "2026-12-08T14:07:15Z",
-      "source": "best-of-mcp-servers"
-    },
-    {
-      "name": "busabase/busabase",
-      "url": "https://github.com/busabase/busabase",
-      "description": "Open-source database and workspace for AI agents to manage typed tables, records, docs, files, and search, with ChangeRequests for human review before important writes.",
-      "category": "databases",
-      "tags": [],
-      "stars": 942,
-      "last_updated": "2026-12-07T10:23:59Z",
+      "stars": 963,
+      "last_updated": "2026-12-09T14:07:41Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -1658,8 +1648,18 @@
       "description": "MCP server exposing SSH control for Linux and Windows servers via Model Context Protocol. Securely execute remote shell commands with password or SSH key authentication.",
       "category": "command-line",
       "tags": [],
-      "stars": 939,
-      "last_updated": "2026-12-08T13:38:45Z",
+      "stars": 943,
+      "last_updated": "2026-12-09T07:48:24Z",
+      "source": "best-of-mcp-servers"
+    },
+    {
+      "name": "busabase/busabase",
+      "url": "https://github.com/busabase/busabase",
+      "description": "Open-source database and workspace for AI agents to manage typed tables, records, docs, files, and search, with ChangeRequests for human review before important writes.",
+      "category": "databases",
+      "tags": [],
+      "stars": 943,
+      "last_updated": "2026-12-07T10:23:59Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -1668,7 +1668,7 @@
       "description": "A reverse proxy and management layer for MCP servers, enabling scalable, session-aware routing and lifecycle management in Kubernetes environments.",
       "category": "aggregators",
       "tags": [],
-      "stars": 936,
+      "stars": 937,
       "last_updated": "2026-12-01T08:00:14Z",
       "source": "best-of-mcp-servers"
     },
@@ -1693,23 +1693,23 @@
       "source": "best-of-mcp-servers"
     },
     {
-      "name": "karanb192/reddit-mcp-buddy",
-      "url": "https://github.com/karanb192/reddit-mcp-buddy",
-      "description": "Browse Reddit posts, search content, and analyze user activity without API keys. Works out-of-the-box with Claude Desktop.",
-      "category": "social-media",
-      "tags": [],
-      "stars": 925,
-      "last_updated": "2026-12-06T14:42:25Z",
-      "source": "best-of-mcp-servers"
-    },
-    {
       "name": "ClickHouse/mcp-clickhouse",
       "url": "https://github.com/ClickHouse/mcp-clickhouse",
       "description": "ClickHouse database integration with schema inspection and query capabilities",
       "category": "databases",
       "tags": [],
-      "stars": 923,
+      "stars": 925,
       "last_updated": "2026-12-07T19:34:16Z",
+      "source": "best-of-mcp-servers"
+    },
+    {
+      "name": "karanb192/reddit-mcp-buddy",
+      "url": "https://github.com/karanb192/reddit-mcp-buddy",
+      "description": "Browse Reddit posts, search content, and analyze user activity without API keys. Works out-of-the-box with Claude Desktop.",
+      "category": "social-media",
+      "tags": [],
+      "stars": 924,
+      "last_updated": "2026-12-06T14:42:25Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -1748,7 +1748,7 @@
       "description": "Enable AI LLMs to execute trades using MetaTrader 5 platform",
       "category": "finance-and-fintech",
       "tags": [],
-      "stars": 871,
+      "stars": 872,
       "last_updated": "2026-03-28T18:39:29Z",
       "source": "best-of-mcp-servers"
     },
@@ -1759,7 +1759,7 @@
       "category": "command-line",
       "tags": [],
       "stars": 870,
-      "last_updated": "2026-12-08T13:23:18Z",
+      "last_updated": "2026-12-09T04:59:52Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -1768,18 +1768,8 @@
       "description": "Self-hosted MCP gateway turning REST, SOAP and GraphQL APIs and SQL/NoSQL databases into MCP tools without code, with spec import, pre-built adapters and RBAC.",
       "category": "aggregators",
       "tags": [],
-      "stars": 855,
-      "last_updated": "2026-12-08T16:31:39Z",
-      "source": "best-of-mcp-servers"
-    },
-    {
-      "name": "zcaceres/fetch-mcp",
-      "url": "https://github.com/zcaceres/fetch-mcp",
-      "description": "An MCP server to flexibly fetch JSON, text, and HTML data",
-      "category": "developer-tools",
-      "tags": [],
-      "stars": 836,
-      "last_updated": "2026-12-01T21:49:15Z",
+      "stars": 858,
+      "last_updated": "2026-12-09T17:26:25Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -1788,8 +1778,8 @@
       "description": "Search local AI-agent conversation history by file or exact phrase and recall original source turns through four read-only tools.",
       "category": "knowledge-and-memory",
       "tags": [],
-      "stars": 835,
-      "last_updated": "2026-12-08T18:18:46Z",
+      "stars": 837,
+      "last_updated": "2026-12-08T23:20:57Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -1798,8 +1788,18 @@
       "description": "A source-available, self-improving QA agent for natural-language web and mobile tests. Its MCP server lets coding agents author tests and enqueue runs, inspect evidence, and triage failures with persistent test memory.",
       "category": "browser-automation",
       "tags": [],
-      "stars": 834,
-      "last_updated": "2026-12-08T17:18:38Z",
+      "stars": 836,
+      "last_updated": "2026-12-09T18:08:24Z",
+      "source": "best-of-mcp-servers"
+    },
+    {
+      "name": "zcaceres/fetch-mcp",
+      "url": "https://github.com/zcaceres/fetch-mcp",
+      "description": "An MCP server to flexibly fetch JSON, text, and HTML data",
+      "category": "developer-tools",
+      "tags": [],
+      "stars": 835,
+      "last_updated": "2026-12-01T21:49:15Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -1808,8 +1808,18 @@
       "description": "A native Model Context Protocol server for Ghidra. Includes GUI configuration and logging, 31 powerful tools and no external dependencies.",
       "category": "security",
       "tags": [],
-      "stars": 823,
+      "stars": 824,
       "last_updated": "2026-11-23T17:15:08Z",
+      "source": "best-of-mcp-servers"
+    },
+    {
+      "name": "huggingface/funes",
+      "url": "https://github.com/huggingface/funes",
+      "description": "Read-only recall over your past Claude Code, Codex, pi and Hermes sessions: semantic search for past decisions, rationale and findings, plus tools to list sessions, get the gist of one, find exact strings in it and read its turns. Works on your local memory or on any memory published as a Hugging Face dataset.",
+      "category": "knowledge-and-memory",
+      "tags": [],
+      "stars": 813,
+      "last_updated": "2026-12-09T15:36:40Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -1828,18 +1838,8 @@
       "description": "Local memory for coding agents. What you teach one agent goes into a store in your repo, and your other agents read the same store.",
       "category": "knowledge-and-memory",
       "tags": [],
-      "stars": 808,
-      "last_updated": "2026-12-08T14:07:34Z",
-      "source": "best-of-mcp-servers"
-    },
-    {
-      "name": "huggingface/funes",
-      "url": "https://github.com/huggingface/funes",
-      "description": "Read-only recall over your past Claude Code, Codex, pi and Hermes sessions: semantic search for past decisions, rationale and findings, plus tools to list sessions, get the gist of one, find exact strings in it and read its turns. Works on your local memory or on any memory published as a Hugging Face dataset.",
-      "category": "knowledge-and-memory",
-      "tags": [],
-      "stars": 808,
-      "last_updated": "2026-12-08T18:24:30Z",
+      "stars": 807,
+      "last_updated": "2026-12-09T12:36:01Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -1858,7 +1858,7 @@
       "description": "Integrate with Docker to manage containers, images, volumes, and networks.",
       "category": "developer-tools",
       "tags": [],
-      "stars": 762,
+      "stars": 763,
       "last_updated": "2026-08-07T06:46:09Z",
       "source": "best-of-mcp-servers"
     },
@@ -1868,8 +1868,8 @@
       "description": "A fully functional MCP server and CLI for YouTube to automate YouTube operation",
       "category": "browser-automation",
       "tags": [],
-      "stars": 744,
-      "last_updated": "2026-12-08T16:50:57Z",
+      "stars": 746,
+      "last_updated": "2026-12-09T17:28:36Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -1878,7 +1878,7 @@
       "description": "APKTool MCP Server is a MCP server for the Apk Tool to provide automation in reverse engineering of Android APKs.",
       "category": "security",
       "tags": [],
-      "stars": 721,
+      "stars": 722,
       "last_updated": "2026-07-02T14:20:56Z",
       "source": "best-of-mcp-servers"
     },
@@ -1888,8 +1888,8 @@
       "description": "Read-only 14-tool stdio MCP server and CLI for multi-market quantitative stock screening across CN, HK, US, JP, KR, TW, and ETFs, with no-lookahead walk-forward / T+N pattern verification.",
       "category": "finance-and-fintech",
       "tags": [],
-      "stars": 708,
-      "last_updated": "2026-12-08T14:54:14Z",
+      "stars": 722,
+      "last_updated": "2026-12-09T14:22:41Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -1908,7 +1908,7 @@
       "description": "Biomedical research MCP server providing access to PubMed, ClinicalTrials.gov, and MyVariant.info.",
       "category": "bio",
       "tags": [],
-      "stars": 691,
+      "stars": 692,
       "last_updated": "2026-11-10T19:39:03Z",
       "source": "best-of-mcp-servers"
     },
@@ -1919,7 +1919,7 @@
       "category": "databases",
       "tags": [],
       "stars": 676,
-      "last_updated": "2026-12-08T18:02:12Z",
+      "last_updated": "2026-12-09T16:10:53Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -1928,8 +1928,18 @@
       "description": "MCP server for interacting with Neon Management API and databases.",
       "category": "databases",
       "tags": [],
-      "stars": 671,
+      "stars": 672,
       "last_updated": "2026-12-07T22:16:27Z",
+      "source": "best-of-mcp-servers"
+    },
+    {
+      "name": "WeftCut/WeftCut",
+      "url": "https://github.com/WeftCut/WeftCut",
+      "description": "Drive the WeftCut desktop video editor: trim and split clips, keyframes, effects, captions, audio mixing, markers and export, with live edits and dry runs.",
+      "category": "multimedia-process",
+      "tags": [],
+      "stars": 667,
+      "last_updated": "2026-12-09T17:41:37Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -1939,7 +1949,7 @@
       "category": "knowledge-and-memory",
       "tags": [],
       "stars": 666,
-      "last_updated": "2026-12-08T17:41:14Z",
+      "last_updated": "2026-12-09T20:57:38Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -1948,7 +1958,7 @@
       "description": "A Model Context Protocol server for Mem0 that helps manage coding preferences and patterns, providing tools for storing, retrieving and semantically handling code implementations, best practices and technical documentation in IDEs like Cursor and Windsurf",
       "category": "knowledge-and-memory",
       "tags": [],
-      "stars": 660,
+      "stars": 661,
       "last_updated": "2026-03-24T23:36:56Z",
       "source": "best-of-mcp-servers"
     },
@@ -1968,7 +1978,7 @@
       "description": "Generate mermaid diagram and chart with AI MCP dynamically.",
       "category": "customer-data-platforms",
       "tags": [],
-      "stars": 655,
+      "stars": 656,
       "last_updated": "2026-05-15T12:16:57Z",
       "source": "best-of-mcp-servers"
     },
@@ -1999,17 +2009,7 @@
       "category": "data-platforms",
       "tags": [],
       "stars": 626,
-      "last_updated": "2026-12-08T16:53:21Z",
-      "source": "best-of-mcp-servers"
-    },
-    {
-      "name": "WeftCut/WeftCut",
-      "url": "https://github.com/WeftCut/WeftCut",
-      "description": "Drive the WeftCut desktop video editor: trim and split clips, keyframes, effects, captions, audio mixing, markers and export, with live edits and dry runs.",
-      "category": "multimedia-process",
-      "tags": [],
-      "stars": 617,
-      "last_updated": "2026-12-08T17:32:14Z",
+      "last_updated": "2026-12-09T19:05:54Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -2028,8 +2028,8 @@
       "description": "Token optimization through caching and compression, with tools for API optimization, code analysis and real-time monitoring.",
       "category": "developer-tools",
       "tags": [],
-      "stars": 604,
-      "last_updated": "2026-12-07T10:17:48Z",
+      "stars": 605,
+      "last_updated": "2026-12-09T19:40:55Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -2038,7 +2038,7 @@
       "description": "Anki integration for managing notes and decks through natural language.",
       "category": "other-tools-and-integrations",
       "tags": [],
-      "stars": 602,
+      "stars": 603,
       "last_updated": "2026-11-29T18:31:51Z",
       "source": "best-of-mcp-servers"
     },
@@ -2068,8 +2068,8 @@
       "description": "Official Kagi Search MCP Server",
       "category": "search-data-extraction",
       "tags": [],
-      "stars": 583,
-      "last_updated": "2026-11-24T01:20:49Z",
+      "stars": 584,
+      "last_updated": "2026-12-08T21:54:34Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -2078,8 +2078,18 @@
       "description": "MCP server to interact with browser-based meeting platforms (Zoom, Teams, Google Meet). Enables AI agents to send bots to online meetings, gather live transcripts, speak text, and send messages in the meeting chat.",
       "category": "communication",
       "tags": [],
-      "stars": 576,
+      "stars": 577,
       "last_updated": "2026-09-01T11:27:36Z",
+      "source": "best-of-mcp-servers"
+    },
+    {
+      "name": "google/three-live",
+      "url": "https://github.com/google/three-live",
+      "description": "Compile, lint, simulate (60 Hz), and render headless 4-up 3D contact sheets from Three.js to GLB, USDZ, Android (Filament / Jetpack XR), iOS/visionOS (RealityKit), and WebXR.",
+      "category": "gaming",
+      "tags": [],
+      "stars": 576,
+      "last_updated": "2026-12-08T16:04:38Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -2103,23 +2113,13 @@
       "source": "best-of-mcp-servers"
     },
     {
-      "name": "google/three-live",
-      "url": "https://github.com/google/three-live",
-      "description": "Compile, lint, simulate (60 Hz), and render headless 4-up 3D contact sheets from Three.js to GLB, USDZ, Android (Filament / Jetpack XR), iOS/visionOS (RealityKit), and WebXR.",
-      "category": "gaming",
-      "tags": [],
-      "stars": 573,
-      "last_updated": "2026-12-08T16:04:38Z",
-      "source": "best-of-mcp-servers"
-    },
-    {
       "name": "Ikalus1988/MisakaNet",
       "url": "https://github.com/Ikalus1988/MisakaNet",
       "description": "Agent failure memory: search verified debugging lessons from real engineering sessions.",
       "category": "knowledge-and-memory",
       "tags": [],
       "stars": 569,
-      "last_updated": "2026-12-08T18:33:58Z",
+      "last_updated": "2026-12-09T21:09:48Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -2128,8 +2128,18 @@
       "description": "MCP server and desktop app for SSH: commands, file transfers, backups and health checks for AI agents and any MCP client, with per-server read-only modes, human approval, an encrypted vault and an audit trail.",
       "category": "command-line",
       "tags": [],
-      "stars": 566,
-      "last_updated": "2026-12-08T11:09:53Z",
+      "stars": 568,
+      "last_updated": "2026-12-09T05:33:01Z",
+      "source": "best-of-mcp-servers"
+    },
+    {
+      "name": "openaccountants/openaccountants",
+      "url": "https://github.com/openaccountants/openaccountants",
+      "description": "Open-source accounting skills reviewed by licensed accountants, covering income tax, VAT and payroll by country, US state and Canadian province.",
+      "category": "finance-and-fintech",
+      "tags": [],
+      "stars": 544,
+      "last_updated": "2026-12-09T18:53:52Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -2138,7 +2148,7 @@
       "description": "A unified Model Context Protocol server implementation that aggregates multiple MCP servers into one.",
       "category": "aggregators",
       "tags": [],
-      "stars": 544,
+      "stars": 543,
       "last_updated": "2026-12-08T16:14:16Z",
       "source": "best-of-mcp-servers"
     },
@@ -2153,13 +2163,13 @@
       "source": "best-of-mcp-servers"
     },
     {
-      "name": "openaccountants/openaccountants",
-      "url": "https://github.com/openaccountants/openaccountants",
-      "description": "Open-source accounting skills reviewed by licensed accountants, covering income tax, VAT and payroll by country, US state and Canadian province.",
-      "category": "finance-and-fintech",
+      "name": "marcelmarais/spotify-mcp-server",
+      "url": "https://github.com/marcelmarais/spotify-mcp-server",
+      "description": "Control Spotify playback and manage playlists.",
+      "category": "other-tools-and-integrations",
       "tags": [],
-      "stars": 542,
-      "last_updated": "2026-12-08T18:33:18Z",
+      "stars": 531,
+      "last_updated": "2026-11-16T11:34:25Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -2170,16 +2180,6 @@
       "tags": [],
       "stars": 531,
       "last_updated": "2026-12-05T17:08:41Z",
-      "source": "best-of-mcp-servers"
-    },
-    {
-      "name": "marcelmarais/spotify-mcp-server",
-      "url": "https://github.com/marcelmarais/spotify-mcp-server",
-      "description": "Control Spotify playback and manage playlists.",
-      "category": "other-tools-and-integrations",
-      "tags": [],
-      "stars": 530,
-      "last_updated": "2026-11-16T11:34:25Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -2218,8 +2218,8 @@
       "description": "MCPX is a production-ready, open-source gateway to manage MCP servers at scale—centralize tool discovery, access controls, call prioritization, and usage tracking to simplify agent workflows.",
       "category": "aggregators",
       "tags": [],
-      "stars": 509,
-      "last_updated": "2026-12-08T17:04:32Z",
+      "stars": 510,
+      "last_updated": "2026-12-09T18:54:33Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -2228,7 +2228,7 @@
       "description": "An MCP server that prevents cascading errors and scope creep by calling a \"Vibe-check\" agent to ensure user alignment.",
       "category": "other-tools-and-integrations",
       "tags": [],
-      "stars": 507,
+      "stars": 506,
       "last_updated": "2026-11-01T13:52:12Z",
       "source": "best-of-mcp-servers"
     },
@@ -2239,7 +2239,7 @@
       "category": "knowledge-and-memory",
       "tags": [],
       "stars": 502,
-      "last_updated": "2026-12-08T18:00:55Z",
+      "last_updated": "2026-12-09T21:07:50Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -2308,7 +2308,7 @@
       "description": "MCP server and CLI that lets AI agents see and operate Android and iOS devices. The screen is a numbered text list, each reply holds only the lines that changed, and payment taps wait for approval.",
       "category": "developer-tools",
       "tags": [],
-      "stars": 472,
+      "stars": 477,
       "last_updated": "2026-12-05T16:39:39Z",
       "source": "best-of-mcp-servers"
     },
@@ -2318,7 +2318,7 @@
       "description": "MCP server that integrates Microsoft Teams messaging (read, post, mention, list members and threads)",
       "category": "communication",
       "tags": [],
-      "stars": 470,
+      "stars": 472,
       "last_updated": "2026-12-03T12:50:42Z",
       "source": "best-of-mcp-servers"
     },
@@ -2328,8 +2328,8 @@
       "description": "MCP server for Altium Designer. Works inside the live session with around 600 tools for schematics, PCB layout and routing, libraries, projects, design review and audits, changing the open design while the engineer watches.",
       "category": "embedded-system",
       "tags": [],
-      "stars": 463,
-      "last_updated": "2026-12-08T17:17:13Z",
+      "stars": 467,
+      "last_updated": "2026-12-08T21:00:45Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -2369,7 +2369,7 @@
       "category": "aggregators",
       "tags": [],
       "stars": 446,
-      "last_updated": "2026-12-08T16:56:13Z",
+      "last_updated": "2026-12-09T20:59:47Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -2388,7 +2388,7 @@
       "description": "Privacy-first document search server running entirely locally. Supports semantic search over PDFs, DOCX, TXT, and Markdown files with LanceDB vector storage and local embeddings - no API keys or cloud services required.",
       "category": "knowledge-and-memory",
       "tags": [],
-      "stars": 440,
+      "stars": 439,
       "last_updated": "2026-12-07T09:22:52Z",
       "source": "best-of-mcp-servers"
     },
@@ -2418,7 +2418,7 @@
       "description": "Homelab management across multiple servers via SSH: system resource monitoring, Docker containers, Wake-on-LAN, network scans, open-port checks and alerts.",
       "category": "monitoring",
       "tags": [],
-      "stars": 418,
+      "stars": 419,
       "last_updated": "2026-12-07T04:14:45Z",
       "source": "best-of-mcp-servers"
     },
@@ -2438,8 +2438,8 @@
       "description": "A JetBrains IDE plugin that exposes an MCP server, enabling AI coding assistants to leverage the IDE's indexing and refactoring capabilities (rename, safe delete, find references, call hierarchy, type hierarchy, diagnostics and more).",
       "category": "developer-tools",
       "tags": [],
-      "stars": 410,
-      "last_updated": "2026-12-07T04:34:17Z",
+      "stars": 411,
+      "last_updated": "2026-12-09T20:51:00Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -2449,7 +2449,7 @@
       "category": "os-automation",
       "tags": [],
       "stars": 408,
-      "last_updated": "2026-12-08T04:03:05Z",
+      "last_updated": "2026-12-09T02:59:19Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -2459,7 +2459,7 @@
       "category": "version-control",
       "tags": [],
       "stars": 406,
-      "last_updated": "2026-12-08T00:14:11Z",
+      "last_updated": "2026-12-09T00:16:37Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -2470,6 +2470,16 @@
       "tags": [],
       "stars": 405,
       "last_updated": "2026-11-20T17:27:48Z",
+      "source": "best-of-mcp-servers"
+    },
+    {
+      "name": "guaardvark/guaardvark",
+      "url": "https://github.com/guaardvark/guaardvark",
+      "description": "Self-hosted AI studio exposing local image, video and music-video generation, upscaling, RAG and code intelligence, with renders queued on your own GPU.",
+      "category": "multimedia-process",
+      "tags": [],
+      "stars": 402,
+      "last_updated": "2026-12-09T21:02:38Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -2493,22 +2503,12 @@
       "source": "best-of-mcp-servers"
     },
     {
-      "name": "guaardvark/guaardvark",
-      "url": "https://github.com/guaardvark/guaardvark",
-      "description": "Self-hosted AI studio exposing local image, video and music-video generation, upscaling, RAG and code intelligence, with renders queued on your own GPU.",
-      "category": "multimedia-process",
-      "tags": [],
-      "stars": 396,
-      "last_updated": "2026-12-07T20:09:15Z",
-      "source": "best-of-mcp-servers"
-    },
-    {
       "name": "radareorg/radare2-mcp",
       "url": "https://github.com/radareorg/radare2-mcp",
       "description": "MCP server for Radare2 disassembler. Provides AI with capability to disassemble and look into binaries for reverse engineering.",
       "category": "security",
       "tags": [],
-      "stars": 395,
+      "stars": 397,
       "last_updated": "2026-11-26T11:21:40Z",
       "source": "best-of-mcp-servers"
     },
@@ -2518,7 +2518,7 @@
       "description": "Unreal Engine 5.7 editor plugin that gives AI assistants full read/write access to Blueprints, Materials, Animation, Niagara, Config, Editor, Project Index, and Engine Source via MCP. 119 actions across 9 domains. Pure C++, embedded Streamable HTTP server, no Python bridges.",
       "category": "gaming",
       "tags": [],
-      "stars": 389,
+      "stars": 391,
       "last_updated": "2026-11-19T20:13:31Z",
       "source": "best-of-mcp-servers"
     },
@@ -2543,23 +2543,23 @@
       "source": "best-of-mcp-servers"
     },
     {
-      "name": "mcpdotdirect/evm-mcp-server",
-      "url": "https://github.com/mcpdotdirect/evm-mcp-server",
-      "description": "Comprehensive blockchain services for 30+ EVM networks, supporting native tokens, ERC20, NFTs, smart contracts, transactions, and ENS resolution.",
-      "category": "finance-and-fintech",
-      "tags": [],
-      "stars": 380,
-      "last_updated": "2026-12-04T23:48:35Z",
-      "source": "best-of-mcp-servers"
-    },
-    {
       "name": "lacs-project/sysknife",
       "url": "https://github.com/lacs-project/sysknife",
       "description": "Linux system administration via typed actions instead of shell strings, with a signed audit log, one-time approval receipts and automatic rollback.",
       "category": "command-line",
       "tags": [],
-      "stars": 377,
+      "stars": 381,
       "last_updated": "2026-12-08T17:35:17Z",
+      "source": "best-of-mcp-servers"
+    },
+    {
+      "name": "mcpdotdirect/evm-mcp-server",
+      "url": "https://github.com/mcpdotdirect/evm-mcp-server",
+      "description": "Comprehensive blockchain services for 30+ EVM networks, supporting native tokens, ERC20, NFTs, smart contracts, transactions, and ENS resolution.",
+      "category": "finance-and-fintech",
+      "tags": [],
+      "stars": 379,
+      "last_updated": "2026-12-04T23:48:35Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -2578,8 +2578,8 @@
       "description": "Enterprise-grade MCP orchestration platform to create, deploy, and manage custom MCP servers on-premises",
       "category": "aggregators",
       "tags": [],
-      "stars": 372,
-      "last_updated": "2026-12-08T17:04:44Z",
+      "stars": 373,
+      "last_updated": "2026-12-09T09:00:50Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -2608,7 +2608,7 @@
       "description": "An MCP server paired with a browser extension that enables LLM clients to control the user's browser (Firefox).",
       "category": "browser-automation",
       "tags": [],
-      "stars": 363,
+      "stars": 364,
       "last_updated": "2026-08-23T18:44:48Z",
       "source": "best-of-mcp-servers"
     },
@@ -2649,7 +2649,7 @@
       "category": "finance-and-fintech",
       "tags": [],
       "stars": 350,
-      "last_updated": "2026-11-11T04:46:16Z",
+      "last_updated": "2026-12-09T07:07:37Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -2688,8 +2688,8 @@
       "description": "Read-only access to a self-hosted GeoLens geospatial catalog: dataset search, schemas, GeoJSON features, saved maps and sandboxed SQL over PostGIS.",
       "category": "location-services",
       "tags": [],
-      "stars": 332,
-      "last_updated": "2026-12-08T04:02:58Z",
+      "stars": 333,
+      "last_updated": "2026-12-09T12:48:28Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -2719,7 +2719,7 @@
       "category": "developer-tools",
       "tags": [],
       "stars": 321,
-      "last_updated": "2026-12-08T17:30:46Z",
+      "last_updated": "2026-12-09T20:09:24Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -2743,6 +2743,16 @@
       "source": "best-of-mcp-servers"
     },
     {
+      "name": "KyaniteLabs/kinocut",
+      "url": "https://github.com/KyaniteLabs/kinocut",
+      "description": "Local, guardrailed video editing: FFmpeg edits, captions, audio, effects, Hyperframes, repurposing, resumable workflows, quality gates and provenance receipts.",
+      "category": "multimedia-process",
+      "tags": [],
+      "stars": 305,
+      "last_updated": "2026-12-09T20:39:14Z",
+      "source": "best-of-mcp-servers"
+    },
+    {
       "name": "capsulerun/runtime",
       "url": "https://github.com/capsulerun/runtime",
       "description": "Run untrusted Python/JavaScript code in WebAssembly sandboxes.",
@@ -2753,13 +2763,13 @@
       "source": "best-of-mcp-servers"
     },
     {
-      "name": "KyaniteLabs/kinocut",
-      "url": "https://github.com/KyaniteLabs/kinocut",
-      "description": "Local, guardrailed video editing: FFmpeg edits, captions, audio, effects, Hyperframes, repurposing, resumable workflows, quality gates and provenance receipts.",
-      "category": "multimedia-process",
+      "name": "ClickHouse/loom",
+      "url": "https://github.com/ClickHouse/loom",
+      "description": "Self-hosted MCP server that gives AI agents shared long-term memory, document search with citations and a code index, stored in ClickHouse.",
+      "category": "knowledge-and-memory",
       "tags": [],
-      "stars": 304,
-      "last_updated": "2026-12-07T10:52:14Z",
+      "stars": 303,
+      "last_updated": "2026-12-09T21:04:48Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -2793,23 +2803,13 @@
       "source": "best-of-mcp-servers"
     },
     {
-      "name": "ClickHouse/loom",
-      "url": "https://github.com/ClickHouse/loom",
-      "description": "Self-hosted MCP server that gives AI agents shared long-term memory, document search with citations and a code index, stored in ClickHouse.",
-      "category": "knowledge-and-memory",
-      "tags": [],
-      "stars": 297,
-      "last_updated": "2026-12-08T18:31:05Z",
-      "source": "best-of-mcp-servers"
-    },
-    {
       "name": "OpenZeppelin/contracts-wizard",
       "url": "https://github.com/OpenZeppelin/contracts-wizard",
       "description": "Interactive smart contract generator based on OpenZeppelin Contracts.",
       "category": "developer-tools",
       "tags": [],
       "stars": 296,
-      "last_updated": "2026-12-08T15:05:04Z",
+      "last_updated": "2026-12-09T19:05:08Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -2829,7 +2829,7 @@
       "category": "developer-tools",
       "tags": [],
       "stars": 292,
-      "last_updated": "2026-12-08T14:48:28Z",
+      "last_updated": "2026-12-09T16:57:09Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -2868,8 +2868,18 @@
       "description": "MCP server for maigret, a powerful OSINT tool that collects user account information from various public sources. This server provides tools for searching usernames across social networks and analyzing URLs.",
       "category": "security",
       "tags": [],
-      "stars": 280,
+      "stars": 282,
       "last_updated": "2026-12-06T16:09:38Z",
+      "source": "best-of-mcp-servers"
+    },
+    {
+      "name": "codeofaxel/Kiln",
+      "url": "https://github.com/codeofaxel/Kiln",
+      "description": "Run 3D printers end to end: design, slice, queue, monitor via camera and recover from failures over OctoPrint, Moonraker/Klipper, PrusaLink or USB.",
+      "category": "embedded-system",
+      "tags": [],
+      "stars": 279,
+      "last_updated": "2026-12-09T20:35:03Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -2878,7 +2888,7 @@
       "description": "AI-native directory visualization with semantic analysis, ultra-compressed formats for AI consumption, and 10x token reduction. Supports quantum-semantic mode with intelligent file categorization.",
       "category": "file-systems",
       "tags": [],
-      "stars": 275,
+      "stars": 274,
       "last_updated": "2026-12-05T16:10:30Z",
       "source": "best-of-mcp-servers"
     },
@@ -2903,23 +2913,13 @@
       "source": "best-of-mcp-servers"
     },
     {
-      "name": "codeofaxel/Kiln",
-      "url": "https://github.com/codeofaxel/Kiln",
-      "description": "Run 3D printers end to end: design, slice, queue, monitor via camera and recover from failures over OctoPrint, Moonraker/Klipper, PrusaLink or USB.",
-      "category": "embedded-system",
-      "tags": [],
-      "stars": 270,
-      "last_updated": "2026-12-08T08:51:10Z",
-      "source": "best-of-mcp-servers"
-    },
-    {
       "name": "hehehai/AudioSmith",
       "url": "https://github.com/hehehai/AudioSmith",
       "description": "Local voice studio for macOS on Apple silicon with an MCP server (HTTP and stdio): text to speech, voice cloning and design, audiobooks, dubbing and transcription with speakers, run on the Mac's GPU with MLX.",
       "category": "text-to-speech",
       "tags": [],
-      "stars": 269,
-      "last_updated": "2026-11-28T08:13:59Z",
+      "stars": 270,
+      "last_updated": "2026-12-09T12:43:28Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -2928,8 +2928,18 @@
       "description": "Zabbix integration for hosts, items, triggers, templates, problems, data and more.",
       "category": "monitoring",
       "tags": [],
-      "stars": 268,
+      "stars": 269,
       "last_updated": "2026-05-10T12:29:29Z",
+      "source": "best-of-mcp-servers"
+    },
+    {
+      "name": "mifsopo1/MifBlender",
+      "url": "https://github.com/mifsopo1/MifBlender",
+      "description": "Free MCP server and Blender add-on with 737 typed tools that read each result back.",
+      "category": "art-and-culture",
+      "tags": [],
+      "stars": 264,
+      "last_updated": "2026-12-09T06:11:43Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -2938,8 +2948,8 @@
       "description": "Self-hosted US-market data for AI agents, built from primary regulatory sources: SEC filings with full-text and semantic search, XBRL fundamentals, 13F institutional holdings, insider and congressional trades, short interest, FRED macro, CFTC and CBOE positioning, and daily prices. No account and no API key. AGPL-3.0.",
       "category": "finance-and-fintech",
       "tags": [],
-      "stars": 257,
-      "last_updated": "2026-12-08T18:16:57Z",
+      "stars": 258,
+      "last_updated": "2026-12-09T20:59:39Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -2948,7 +2958,7 @@
       "description": "Native Safari browser automation for AI agents via AppleScript — 80 tools, zero overhead, keeps logins, runs silently in background. macOS only.",
       "category": "browser-automation",
       "tags": [],
-      "stars": 255,
+      "stars": 254,
       "last_updated": "2026-12-07T14:54:09Z",
       "source": "best-of-mcp-servers"
     },
@@ -2959,7 +2969,7 @@
       "category": "marketing",
       "tags": [],
       "stars": 254,
-      "last_updated": "2026-12-08T04:33:22Z",
+      "last_updated": "2026-12-09T16:33:43Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -2969,7 +2979,7 @@
       "category": "monitoring",
       "tags": [],
       "stars": 251,
-      "last_updated": "2026-12-02T08:37:35Z",
+      "last_updated": "2026-12-09T06:00:58Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -2979,7 +2989,7 @@
       "category": "aggregators",
       "tags": [],
       "stars": 249,
-      "last_updated": "2026-12-08T00:41:25Z",
+      "last_updated": "2026-12-09T04:32:04Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -2988,8 +2998,8 @@
       "description": "An MCP server for interacting with Apple Reminders on macOS",
       "category": "browser-automation",
       "tags": [],
-      "stars": 246,
-      "last_updated": "2026-11-22T10:14:27Z",
+      "stars": 247,
+      "last_updated": "2026-12-09T10:42:24Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -3059,7 +3069,7 @@
       "category": "command-line",
       "tags": [],
       "stars": 238,
-      "last_updated": "2026-10-28T10:58:04Z",
+      "last_updated": "2026-12-09T03:26:58Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -3109,7 +3119,7 @@
       "category": "developer-tools",
       "tags": [],
       "stars": 226,
-      "last_updated": "2026-12-08T14:10:03Z",
+      "last_updated": "2026-12-09T15:53:28Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -3143,6 +3153,16 @@
       "source": "best-of-mcp-servers"
     },
     {
+      "name": "Seym0n/tiktok-mcp",
+      "url": "https://github.com/Seym0n/tiktok-mcp",
+      "description": "Interact with TikTok videos",
+      "category": "other-tools-and-integrations",
+      "tags": [],
+      "stars": 215,
+      "last_updated": "2026-08-19T22:28:27Z",
+      "source": "best-of-mcp-servers"
+    },
+    {
       "name": "narumiruna/yfinance-mcp",
       "url": "https://github.com/narumiruna/yfinance-mcp",
       "description": "An MCP server that uses yfinance to obtain information from Yahoo Finance.",
@@ -3150,16 +3170,6 @@
       "tags": [],
       "stars": 214,
       "last_updated": "2026-12-06T15:27:59Z",
-      "source": "best-of-mcp-servers"
-    },
-    {
-      "name": "Seym0n/tiktok-mcp",
-      "url": "https://github.com/Seym0n/tiktok-mcp",
-      "description": "Interact with TikTok videos",
-      "category": "other-tools-and-integrations",
-      "tags": [],
-      "stars": 213,
-      "last_updated": "2026-08-19T22:28:27Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -3178,8 +3188,18 @@
       "description": "A Model Context Protocol (MCP) server implementation that connects Large Language Models (LLMs) to GIS operations using GIS libraries, enabling AI assistants to perform accurate geospatial operations and transformations.",
       "category": "location-services",
       "tags": [],
-      "stars": 210,
+      "stars": 211,
       "last_updated": "2026-11-26T13:40:57Z",
+      "source": "best-of-mcp-servers"
+    },
+    {
+      "name": "nikolai-vysotskyi/trace-mcp",
+      "url": "https://github.com/nikolai-vysotskyi/trace-mcp",
+      "description": "Precomputed code-intelligence graph for AI agents — symbol search, call graphs, change impact, and test mapping as structured MCP tools instead of whole-file reads.",
+      "category": "developer-tools",
+      "tags": [],
+      "stars": 209,
+      "last_updated": "2026-12-09T06:54:25Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -3200,16 +3220,6 @@
       "tags": [],
       "stars": 207,
       "last_updated": "2026-11-21T03:13:11Z",
-      "source": "best-of-mcp-servers"
-    },
-    {
-      "name": "nikolai-vysotskyi/trace-mcp",
-      "url": "https://github.com/nikolai-vysotskyi/trace-mcp",
-      "description": "Precomputed code-intelligence graph for AI agents — symbol search, call graphs, change impact, and test mapping as structured MCP tools instead of whole-file reads.",
-      "category": "developer-tools",
-      "tags": [],
-      "stars": 207,
-      "last_updated": "2026-12-08T06:30:08Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -3259,7 +3269,7 @@
       "category": "security",
       "tags": [],
       "stars": 205,
-      "last_updated": "2026-12-08T17:11:14Z",
+      "last_updated": "2026-12-09T20:48:48Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -3283,12 +3293,22 @@
       "source": "best-of-mcp-servers"
     },
     {
+      "name": "ckanthony/openapi-mcp",
+      "url": "https://github.com/ckanthony/openapi-mcp",
+      "description": "OpenAPI-MCP: Dockerized MCP Server to allow your AI agent to access any API with existing api docs.",
+      "category": "code-execution",
+      "tags": [],
+      "stars": 200,
+      "last_updated": "2026-03-21T07:49:31Z",
+      "source": "best-of-mcp-servers"
+    },
+    {
       "name": "tumf/mcp-shell-server",
       "url": "https://github.com/tumf/mcp-shell-server",
       "description": "A secure shell command execution server implementing the Model Context Protocol (MCP)",
       "category": "command-line",
       "tags": [],
-      "stars": 201,
+      "stars": 200,
       "last_updated": "2026-12-06T19:31:43Z",
       "source": "best-of-mcp-servers"
     },
@@ -3300,26 +3320,6 @@
       "tags": [],
       "stars": 199,
       "last_updated": "2026-10-23T04:05:43Z",
-      "source": "best-of-mcp-servers"
-    },
-    {
-      "name": "ckanthony/openapi-mcp",
-      "url": "https://github.com/ckanthony/openapi-mcp",
-      "description": "OpenAPI-MCP: Dockerized MCP Server to allow your AI agent to access any API with existing api docs.",
-      "category": "code-execution",
-      "tags": [],
-      "stars": 199,
-      "last_updated": "2026-03-21T07:49:31Z",
-      "source": "best-of-mcp-servers"
-    },
-    {
-      "name": "mifsopo1/MifBlender",
-      "url": "https://github.com/mifsopo1/MifBlender",
-      "description": "Free MCP server and Blender add-on with 724 typed tools that read each result back.",
-      "category": "art-and-culture",
-      "tags": [],
-      "stars": 198,
-      "last_updated": "2026-12-07T22:11:32Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -3338,8 +3338,8 @@
       "description": "Orchestrates language servers (gopls, rust-analyzer, pyright, jdtls, etc.) into agent-native workflows. 65 code intelligence tools across 30 CI-verified languages: blast-radius analysis, find references/callers, rename, speculative editing, and token-optimized GCF output. Single Go binary.",
       "category": "developer-tools",
       "tags": [],
-      "stars": 193,
-      "last_updated": "2026-12-08T01:29:55Z",
+      "stars": 194,
+      "last_updated": "2026-12-09T10:13:02Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -3348,8 +3348,18 @@
       "description": "SerpApi MCP Server for Google and other search engine results. Provides multi-engine search across Google, Bing, Yahoo, DuckDuckGo, YouTube, eBay, and more with real-time weather data, stock market information, and flexible JSON response modes.",
       "category": "search-data-extraction",
       "tags": [],
-      "stars": 193,
+      "stars": 194,
       "last_updated": "2026-12-07T10:07:50Z",
+      "source": "best-of-mcp-servers"
+    },
+    {
+      "name": "membaseai/membase",
+      "url": "https://github.com/membaseai/membase",
+      "description": "Long-term memory for AI agents. One memory that Claude Code, Cursor, Codex, ChatGPT and your own agents share over MCP, hosted or local, with the source on every search result.",
+      "category": "knowledge-and-memory",
+      "tags": [],
+      "stars": 193,
+      "last_updated": "2026-12-09T09:39:21Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -3359,7 +3369,17 @@
       "category": "coding-agents",
       "tags": [],
       "stars": 192,
-      "last_updated": "2026-12-08T15:01:52Z",
+      "last_updated": "2026-12-09T16:03:26Z",
+      "source": "best-of-mcp-servers"
+    },
+    {
+      "name": "metavert-io/lastsaas",
+      "url": "https://github.com/metavert-io/lastsaas",
+      "description": "MCP server for SaaS administration. Manage users, subscriptions, billing (Stripe), system logs, and multi-tenant operations through natural language. Built with Go and React.",
+      "category": "developer-tools",
+      "tags": [],
+      "stars": 192,
+      "last_updated": "2026-11-18T22:39:51Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -3370,16 +3390,6 @@
       "tags": [],
       "stars": 191,
       "last_updated": "2026-12-08T12:46:52Z",
-      "source": "best-of-mcp-servers"
-    },
-    {
-      "name": "metavert-io/lastsaas",
-      "url": "https://github.com/metavert-io/lastsaas",
-      "description": "MCP server for SaaS administration. Manage users, subscriptions, billing (Stripe), system logs, and multi-tenant operations through natural language. Built with Go and React.",
-      "category": "developer-tools",
-      "tags": [],
-      "stars": 191,
-      "last_updated": "2026-11-18T22:39:51Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -3423,6 +3433,16 @@
       "source": "best-of-mcp-servers"
     },
     {
+      "name": "nesquikm/mcp-rubber-duck",
+      "url": "https://github.com/nesquikm/mcp-rubber-duck",
+      "description": "An MCP server that bridges to multiple OpenAI-compatible LLMs - your AI rubber duck debugging panel for explaining problems to various AI \"ducks\" and getting different perspectives",
+      "category": "coding-agents",
+      "tags": [],
+      "stars": 185,
+      "last_updated": "2026-12-08T09:32:57Z",
+      "source": "best-of-mcp-servers"
+    },
+    {
       "name": "tinyfish-io/agentql-mcp",
       "url": "https://github.com/tinyfish-io/agentql-mcp",
       "description": "MCP server that provides AgentQL's data extraction capabilities.",
@@ -3430,16 +3450,6 @@
       "tags": [],
       "stars": 185,
       "last_updated": "2026-12-01T18:29:26Z",
-      "source": "best-of-mcp-servers"
-    },
-    {
-      "name": "nesquikm/mcp-rubber-duck",
-      "url": "https://github.com/nesquikm/mcp-rubber-duck",
-      "description": "An MCP server that bridges to multiple OpenAI-compatible LLMs - your AI rubber duck debugging panel for explaining problems to various AI \"ducks\" and getting different perspectives",
-      "category": "coding-agents",
-      "tags": [],
-      "stars": 184,
-      "last_updated": "2026-12-08T09:32:57Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -3473,16 +3483,6 @@
       "source": "best-of-mcp-servers"
     },
     {
-      "name": "membaseai/membase",
-      "url": "https://github.com/membaseai/membase",
-      "description": "Long-term memory for AI agents. One memory that Claude Code, Cursor, Codex, ChatGPT and your own agents share over MCP, hosted or local, with the source on every search result.",
-      "category": "knowledge-and-memory",
-      "tags": [],
-      "stars": 178,
-      "last_updated": "2026-12-07T07:38:13Z",
-      "source": "best-of-mcp-servers"
-    },
-    {
       "name": "janreges/ai-distiller",
       "url": "https://github.com/janreges/ai-distiller",
       "description": "Extracts essential code structure from large codebases into AI-digestible format, helping AI agents write code that correctly uses existing APIs on the first attempt.",
@@ -3498,7 +3498,7 @@
       "description": "Persistent intelligence infrastructure for agentic development that gives AI coding assistants cumulative memory and pattern learning. Hybrid TypeScript/Rust implementation with local-first storage using SQLite + SurrealDB for semantic analysis and incremental codebase understanding.",
       "category": "knowledge-and-memory",
       "tags": [],
-      "stars": 175,
+      "stars": 176,
       "last_updated": "2025-12-23T15:59:37Z",
       "source": "best-of-mcp-servers"
     },
@@ -3559,7 +3559,7 @@
       "category": "aggregators",
       "tags": [],
       "stars": 170,
-      "last_updated": "2026-12-08T10:39:34Z",
+      "last_updated": "2026-12-09T07:07:16Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -3589,7 +3589,7 @@
       "category": "knowledge-and-memory",
       "tags": [],
       "stars": 167,
-      "last_updated": "2026-12-08T17:03:26Z",
+      "last_updated": "2026-12-09T19:18:57Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -3623,6 +3623,16 @@
       "source": "best-of-mcp-servers"
     },
     {
+      "name": "horw/esp-mcp",
+      "url": "https://github.com/horw/esp-mcp",
+      "description": "Workflow for fixing build issues in ESP32 series chips using ESP-IDF.",
+      "category": "embedded-system",
+      "tags": [],
+      "stars": 163,
+      "last_updated": "2025-12-27T01:32:27Z",
+      "source": "best-of-mcp-servers"
+    },
+    {
       "name": "weaviate/mcp-server-weaviate",
       "url": "https://github.com/weaviate/mcp-server-weaviate",
       "description": "An MCP Server to connect to your Weaviate collections as a knowledge base as well as using Weaviate as a chat memory store.",
@@ -3630,16 +3640,6 @@
       "tags": [],
       "stars": 162,
       "last_updated": "2026-05-26T15:59:36Z",
-      "source": "best-of-mcp-servers"
-    },
-    {
-      "name": "horw/esp-mcp",
-      "url": "https://github.com/horw/esp-mcp",
-      "description": "Workflow for fixing build issues in ESP32 series chips using ESP-IDF.",
-      "category": "embedded-system",
-      "tags": [],
-      "stars": 162,
-      "last_updated": "2025-12-27T01:32:27Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -3678,8 +3678,8 @@
       "description": "Multi-cluster Kubernetes dashboard with built-in MCP server (kc-agent) for AI-assisted operations, real-time observability, and integrations with 20+ CNCF projects across edge and cloud clusters.",
       "category": "cloud-platforms",
       "tags": [],
-      "stars": 158,
-      "last_updated": "2026-12-08T18:26:43Z",
+      "stars": 157,
+      "last_updated": "2026-12-09T21:04:18Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -3728,7 +3728,7 @@
       "description": "Web scraper that returns clean Markdown, distributed as a single binary.",
       "category": "browser-automation",
       "tags": [],
-      "stars": 153,
+      "stars": 154,
       "last_updated": "2026-10-04T07:54:25Z",
       "source": "best-of-mcp-servers"
     },
@@ -3889,7 +3889,7 @@
       "category": "other-tools-and-integrations",
       "tags": [],
       "stars": 139,
-      "last_updated": "2026-12-08T15:30:05Z",
+      "last_updated": "2026-12-09T12:10:47Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -3908,7 +3908,7 @@
       "description": "A MCP server that enables AI assistants to operation resources on Alibaba Cloud, supporting ECS, Cloud Monitor, OOS and widely used cloud products.",
       "category": "cloud-platforms",
       "tags": [],
-      "stars": 137,
+      "stars": 138,
       "last_updated": "2026-11-17T11:58:31Z",
       "source": "best-of-mcp-servers"
     },
@@ -3939,7 +3939,7 @@
       "category": "search-data-extraction",
       "tags": [],
       "stars": 133,
-      "last_updated": "2026-12-04T21:40:36Z",
+      "last_updated": "2026-12-08T21:30:22Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -4028,8 +4028,8 @@
       "description": "Open-source (MIT) self-hosted workspace: Markdown docs, data tables and whiteboards stored as plain files in Git. The MCP server is built into every instance (Streamable HTTP at /mcp, OAuth 2.1 or personal access tokens) with 52 tools to search, read and write pages, tables, forms and whiteboards with the connecting user's rights. Listed in the official MCP Registry as io.github.evergreen-it-dev/folio.",
       "category": "knowledge-and-memory",
       "tags": [],
-      "stars": 113,
-      "last_updated": "2026-12-07T15:33:04Z",
+      "stars": 116,
+      "last_updated": "2026-12-09T20:38:07Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -4119,7 +4119,7 @@
       "category": "developer-tools",
       "tags": [],
       "stars": 100,
-      "last_updated": "2026-11-25T17:32:05Z",
+      "last_updated": "2026-12-09T19:29:11Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -4169,7 +4169,7 @@
       "category": "developer-tools",
       "tags": [],
       "stars": 95,
-      "last_updated": "2026-12-07T23:05:23Z",
+      "last_updated": "2026-12-09T19:49:01Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -4203,23 +4203,33 @@
       "source": "best-of-mcp-servers"
     },
     {
-      "name": "ignaciohermosillacornejo/copilot-money-mcp",
-      "url": "https://github.com/ignaciohermosillacornejo/copilot-money-mcp",
-      "description": "Read and manage Copilot Money data: transactions, budgets, accounts, recurring charges, investments and goals, with local reads and opt-in writes.",
-      "category": "finance-and-fintech",
-      "tags": [],
-      "stars": 93,
-      "last_updated": "2026-12-07T07:54:49Z",
-      "source": "best-of-mcp-servers"
-    },
-    {
       "name": "MikkoParkkola/mcp-gateway",
       "url": "https://github.com/MikkoParkkola/mcp-gateway",
       "description": "MCP gateway with single-port multiplexing and meta-tools that replace individual tool registrations, plus hot-reloadable capabilities and OpenAPI import.",
       "category": "aggregators",
       "tags": [],
-      "stars": 92,
-      "last_updated": "2026-12-08T17:43:30Z",
+      "stars": 94,
+      "last_updated": "2026-12-09T21:07:29Z",
+      "source": "best-of-mcp-servers"
+    },
+    {
+      "name": "ignaciohermosillacornejo/copilot-money-mcp",
+      "url": "https://github.com/ignaciohermosillacornejo/copilot-money-mcp",
+      "description": "Read and manage Copilot Money data: transactions, budgets, accounts, recurring charges, investments and goals, with local reads and opt-in writes.",
+      "category": "finance-and-fintech",
+      "tags": [],
+      "stars": 94,
+      "last_updated": "2026-12-07T07:54:49Z",
+      "source": "best-of-mcp-servers"
+    },
+    {
+      "name": "rashidazarang/airtable-mcp",
+      "url": "https://github.com/rashidazarang/airtable-mcp",
+      "description": "Connect AI tools directly to Airtable. Query, create, update, and delete records using natural language. Features include base management, table operations, schema manipulation, record filtering, and data migration through a standardized MCP interface.",
+      "category": "databases",
+      "tags": [],
+      "stars": 91,
+      "last_updated": "2026-12-07T21:05:39Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -4250,16 +4260,6 @@
       "tags": [],
       "stars": 90,
       "last_updated": "2026-03-14T02:22:44Z",
-      "source": "best-of-mcp-servers"
-    },
-    {
-      "name": "rashidazarang/airtable-mcp",
-      "url": "https://github.com/rashidazarang/airtable-mcp",
-      "description": "Connect AI tools directly to Airtable. Query, create, update, and delete records using natural language. Features include base management, table operations, schema manipulation, record filtering, and data migration through a standardized MCP interface.",
-      "category": "databases",
-      "tags": [],
-      "stars": 90,
-      "last_updated": "2026-12-07T21:05:39Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -4349,7 +4349,7 @@
       "category": "data-platforms",
       "tags": [],
       "stars": 84,
-      "last_updated": "2026-12-08T14:50:42Z",
+      "last_updated": "2026-12-09T16:00:54Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -4379,7 +4379,7 @@
       "category": "monitoring",
       "tags": [],
       "stars": 81,
-      "last_updated": "2026-12-08T12:40:03Z",
+      "last_updated": "2026-12-09T14:17:52Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -4389,7 +4389,7 @@
       "category": "coding-agents",
       "tags": [],
       "stars": 80,
-      "last_updated": "2026-12-04T18:11:24Z",
+      "last_updated": "2026-12-09T13:32:12Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -4408,7 +4408,7 @@
       "description": "Neuroscience-inspired memory for Claude Code on PostgreSQL/pgvector: decay, consolidation, a predictive-coding write gate and lifecycle hooks.",
       "category": "knowledge-and-memory",
       "tags": [],
-      "stars": 79,
+      "stars": 80,
       "last_updated": "2026-12-08T17:15:26Z",
       "source": "best-of-mcp-servers"
     },
@@ -4443,6 +4443,16 @@
       "source": "best-of-mcp-servers"
     },
     {
+      "name": "spranab/brainstorm-mcp",
+      "url": "https://github.com/spranab/brainstorm-mcp",
+      "description": "Runs multi-round debates between several models (GPT, Gemini, DeepSeek, Claude, local Ollama), then returns a structured synthesis with the recommendation, tradeoffs and the strongest disagreement.",
+      "category": "developer-tools",
+      "tags": [],
+      "stars": 75,
+      "last_updated": "2026-12-09T03:40:22Z",
+      "source": "best-of-mcp-servers"
+    },
+    {
       "name": "kdqed/zaturn",
       "url": "https://github.com/kdqed/zaturn",
       "description": "Link multiple data sources (SQL, CSV, Parquet, etc.) and ask AI to analyze the data for insights and visualizations.",
@@ -4450,16 +4460,6 @@
       "tags": [],
       "stars": 75,
       "last_updated": "2025-11-12T06:17:05Z",
-      "source": "best-of-mcp-servers"
-    },
-    {
-      "name": "spranab/brainstorm-mcp",
-      "url": "https://github.com/spranab/brainstorm-mcp",
-      "description": "Runs multi-round debates between several models (GPT, Gemini, DeepSeek, Claude, local Ollama), then returns a structured synthesis with the recommendation, tradeoffs and the strongest disagreement.",
-      "category": "developer-tools",
-      "tags": [],
-      "stars": 74,
-      "last_updated": "2026-10-28T14:30:14Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -4479,7 +4479,7 @@
       "category": "browser-automation",
       "tags": [],
       "stars": 70,
-      "last_updated": "2026-12-08T18:02:01Z",
+      "last_updated": "2026-12-09T12:18:40Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -4499,7 +4499,7 @@
       "category": "communication",
       "tags": [],
       "stars": 66,
-      "last_updated": "2026-12-07T13:15:11Z",
+      "last_updated": "2026-12-09T11:59:49Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -4508,8 +4508,18 @@
       "description": "Local-first open-source video editor with an MCP server, so AI agents can cut, caption and render on a real timeline you keep editing.",
       "category": "multimedia-process",
       "tags": [],
-      "stars": 65,
-      "last_updated": "2026-12-08T14:56:39Z",
+      "stars": 66,
+      "last_updated": "2026-12-09T19:51:40Z",
+      "source": "best-of-mcp-servers"
+    },
+    {
+      "name": "last9/last9-mcp-server",
+      "url": "https://github.com/last9/last9-mcp-server",
+      "description": "Bring real-time production logs, metrics and traces from Last9 into your local environment to fix code.",
+      "category": "monitoring",
+      "tags": [],
+      "stars": 63,
+      "last_updated": "2026-12-09T14:43:45Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -4523,23 +4533,13 @@
       "source": "best-of-mcp-servers"
     },
     {
-      "name": "last9/last9-mcp-server",
-      "url": "https://github.com/last9/last9-mcp-server",
-      "description": "Bring real-time production logs, metrics and traces from Last9 into your local environment to fix code.",
-      "category": "monitoring",
-      "tags": [],
-      "stars": 62,
-      "last_updated": "2026-12-08T12:52:49Z",
-      "source": "best-of-mcp-servers"
-    },
-    {
       "name": "janwilmake/openpolsia",
       "url": "https://github.com/janwilmake/openpolsia",
       "description": "Firmkit, a remote MCP server (Streamable HTTP, OAuth) that lets an AI run a company: website and app hosting, own domain, company email, Stripe payments, analytics and Git repos. Hosted at firmkit.cc.",
       "category": "workplace-and-productivity",
       "tags": [],
       "stars": 62,
-      "last_updated": "2026-12-08T18:28:49Z",
+      "last_updated": "2026-12-09T21:09:06Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -4549,7 +4549,7 @@
       "category": "cloud-platforms",
       "tags": [],
       "stars": 59,
-      "last_updated": "2026-12-08T00:47:04Z",
+      "last_updated": "2026-12-09T19:47:01Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -4579,7 +4579,7 @@
       "category": "version-control",
       "tags": [],
       "stars": 58,
-      "last_updated": "2026-12-08T18:33:41Z",
+      "last_updated": "2026-12-09T20:12:46Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -4589,7 +4589,7 @@
       "category": "developer-tools",
       "tags": [],
       "stars": 57,
-      "last_updated": "2026-12-08T09:28:16Z",
+      "last_updated": "2026-12-09T11:11:53Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -4599,7 +4599,7 @@
       "category": "aggregators",
       "tags": [],
       "stars": 55,
-      "last_updated": "2026-12-08T00:47:21Z",
+      "last_updated": "2026-12-09T15:12:02Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -4618,8 +4618,8 @@
       "description": "One-line installable MCP server that adds reusable customization elements — personas, skills, templates, agents, memory, and ensembles (collected customization tools) — to any MCP Client application. Dynamic permissioning for safe AI operations, a robust validation architecture, versioning, and a public collection of shareable content.",
       "category": "knowledge-and-memory",
       "tags": [],
-      "stars": 49,
-      "last_updated": "2026-12-08T16:32:19Z",
+      "stars": 50,
+      "last_updated": "2026-12-09T00:41:48Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -4638,8 +4638,18 @@
       "description": "Hosted MCP server for Pinto Notes, a free, open-source notes app for Mac. ChatGPT, Claude, Claude Code and Codex can search, read and edit your notes over OAuth, and every change keeps the previous version.",
       "category": "knowledge-and-memory",
       "tags": [],
-      "stars": 46,
-      "last_updated": "2026-12-08T16:52:13Z",
+      "stars": 47,
+      "last_updated": "2026-12-09T10:56:46Z",
+      "source": "best-of-mcp-servers"
+    },
+    {
+      "name": "Markbase-Team/Markbase",
+      "url": "https://github.com/Markbase-Team/Markbase",
+      "description": "Shared markdown docs for a team and its agents. Agents read, search and edit them over a hosted MCP server, with comments and version history.",
+      "category": "knowledge-and-memory",
+      "tags": [],
+      "stars": 47,
+      "last_updated": "2026-12-09T07:54:02Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -4649,7 +4659,7 @@
       "category": "multimedia-process",
       "tags": [],
       "stars": 46,
-      "last_updated": "2026-12-08T17:44:39Z",
+      "last_updated": "2026-12-09T21:09:34Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -4669,7 +4679,7 @@
       "category": "security",
       "tags": [],
       "stars": 40,
-      "last_updated": "2026-12-08T03:15:29Z",
+      "last_updated": "2026-12-09T19:00:35Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -4679,7 +4689,7 @@
       "category": "knowledge-and-memory",
       "tags": [],
       "stars": 38,
-      "last_updated": "2026-12-08T15:36:46Z",
+      "last_updated": "2026-12-09T13:37:49Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -4689,7 +4699,7 @@
       "category": "knowledge-and-memory",
       "tags": [],
       "stars": 35,
-      "last_updated": "2026-12-08T04:01:53Z",
+      "last_updated": "2026-12-09T03:48:27Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -4699,7 +4709,7 @@
       "category": "social-media",
       "tags": [],
       "stars": 33,
-      "last_updated": "2026-11-30T15:38:05Z",
+      "last_updated": "2026-12-09T09:11:06Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -4709,7 +4719,7 @@
       "category": "communication",
       "tags": [],
       "stars": 31,
-      "last_updated": "2026-12-08T14:50:36Z",
+      "last_updated": "2026-12-09T21:02:08Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -4719,7 +4729,17 @@
       "category": "security",
       "tags": [],
       "stars": 31,
-      "last_updated": "2026-12-08T06:42:19Z",
+      "last_updated": "2026-12-09T06:47:55Z",
+      "source": "best-of-mcp-servers"
+    },
+    {
+      "name": "QuoteMem/QuoteMem",
+      "url": "https://github.com/QuoteMem/QuoteMem",
+      "description": "Local long-term memory for AI agents where each memory keeps the exact quote it came from, with versioned updates, history and provenance lookup, and a two-step forget; stdio MCP server from the quotemem npm package.",
+      "category": "knowledge-and-memory",
+      "tags": [],
+      "stars": 31,
+      "last_updated": "2026-12-09T10:35:39Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -4759,7 +4779,7 @@
       "category": "aggregators",
       "tags": [],
       "stars": 25,
-      "last_updated": "2026-12-08T18:23:28Z",
+      "last_updated": "2026-12-09T20:58:23Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -4809,7 +4829,7 @@
       "category": "security",
       "tags": [],
       "stars": 17,
-      "last_updated": "2026-12-07T23:12:05Z",
+      "last_updated": "2026-12-09T20:59:31Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -4819,7 +4839,7 @@
       "category": "aggregators",
       "tags": [],
       "stars": 16,
-      "last_updated": "2026-12-08T18:33:34Z",
+      "last_updated": "2026-12-08T20:03:49Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -4829,7 +4849,7 @@
       "category": "developer-tools",
       "tags": [],
       "stars": 15,
-      "last_updated": "2026-12-08T05:30:22Z",
+      "last_updated": "2026-12-09T04:12:55Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -4839,7 +4859,7 @@
       "category": "cloud-platforms",
       "tags": [],
       "stars": 14,
-      "last_updated": "2026-12-08T00:05:53Z",
+      "last_updated": "2026-12-09T20:57:40Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -4849,7 +4869,7 @@
       "category": "communication",
       "tags": [],
       "stars": 14,
-      "last_updated": "2026-12-08T15:48:13Z",
+      "last_updated": "2026-12-09T12:44:53Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -4859,7 +4879,7 @@
       "category": "workplace-and-productivity",
       "tags": [],
       "stars": 14,
-      "last_updated": "2026-12-08T12:52:35Z",
+      "last_updated": "2026-12-09T14:04:31Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -4899,7 +4919,7 @@
       "category": "knowledge-and-memory",
       "tags": [],
       "stars": 9,
-      "last_updated": "2026-12-07T09:35:06Z",
+      "last_updated": "2026-12-09T20:22:43Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -4909,7 +4929,7 @@
       "category": "multimedia-process",
       "tags": [],
       "stars": 7,
-      "last_updated": "2026-12-08T09:49:04Z",
+      "last_updated": "2026-12-09T15:57:17Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -4919,7 +4939,7 @@
       "category": "coding-agents",
       "tags": [],
       "stars": 7,
-      "last_updated": "2026-12-08T16:24:35Z",
+      "last_updated": "2026-12-09T20:36:11Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -4943,6 +4963,16 @@
       "source": "best-of-mcp-servers"
     },
     {
+      "name": "Slatebox/slatebox",
+      "url": "https://github.com/Slatebox/slatebox",
+      "description": "Free, open-source (MIT) team canvas. Agents create and edit mind maps, flowcharts, architecture diagrams, Gantt plans and presentations as editable notes on a live slate the team edits too. Mermaid in and out, draw.io and Visio import. Hosted (Streamable HTTP, OAuth 2.1) or local via npx slatebox-mcp. Listed in the official MCP Registry as com.slatebox/slatebox.",
+      "category": "architecture-and-design",
+      "tags": [],
+      "stars": 6,
+      "last_updated": "2026-12-09T20:50:30Z",
+      "source": "best-of-mcp-servers"
+    },
+    {
       "name": "nicklaunches/youtube-advanced-suite",
       "url": "https://github.com/nicklaunches/youtube-advanced-suite",
       "description": "Read-only MCP server over your own YouTube channel analytics (overview, videos, traffic sources with impressions and CTR, retention, audience, comments), read from a local SQLite history captured from YouTube Studio. Unofficial, not affiliated with YouTube or Google.",
@@ -4959,7 +4989,7 @@
       "category": "knowledge-and-memory",
       "tags": [],
       "stars": 6,
-      "last_updated": "2026-12-07T23:03:40Z",
+      "last_updated": "2026-12-09T11:01:07Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -5005,7 +5035,7 @@
       "category": "monitoring",
       "tags": [],
       "stars": 5,
-      "last_updated": "2026-12-08T17:58:27Z",
+      "last_updated": "2026-12-09T20:54:49Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -5015,7 +5045,7 @@
       "category": "security",
       "tags": [],
       "stars": 5,
-      "last_updated": "2026-12-08T18:33:12Z",
+      "last_updated": "2026-12-08T20:16:32Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -5045,7 +5075,7 @@
       "category": "finance-and-fintech",
       "tags": [],
       "stars": 5,
-      "last_updated": "2026-12-06T22:23:55Z",
+      "last_updated": "2026-12-09T19:19:38Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -5055,7 +5085,7 @@
       "category": "data-visualization",
       "tags": [],
       "stars": 4,
-      "last_updated": "2026-12-08T17:03:51Z",
+      "last_updated": "2026-12-09T19:15:25Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -5065,7 +5095,7 @@
       "category": "security",
       "tags": [],
       "stars": 4,
-      "last_updated": "2026-12-08T18:27:37Z",
+      "last_updated": "2026-12-09T20:56:44Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -5095,17 +5125,7 @@
       "category": "data-science-tools",
       "tags": [],
       "stars": 3,
-      "last_updated": "2026-12-08T18:19:54Z",
-      "source": "best-of-mcp-servers"
-    },
-    {
-      "name": "Slatebox/slatebox",
-      "url": "https://github.com/Slatebox/slatebox",
-      "description": "Free, open-source (MIT) team canvas. Agents create and edit mind maps, flowcharts, architecture diagrams, Gantt plans and presentations as editable notes on a live slate the team edits too. Mermaid in and out, draw.io and Visio import. Hosted (Streamable HTTP, OAuth 2.1) or local via npx slatebox-mcp. Listed in the official MCP Registry as com.slatebox/slatebox.",
-      "category": "architecture-and-design",
-      "tags": [],
-      "stars": 3,
-      "last_updated": "2026-12-08T17:16:27Z",
+      "last_updated": "2026-12-09T18:31:25Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -5126,6 +5146,16 @@
       "tags": [],
       "stars": 3,
       "last_updated": "2026-12-02T15:46:18Z",
+      "source": "best-of-mcp-servers"
+    },
+    {
+      "name": "textbee/textbee-mcp",
+      "url": "https://github.com/textbee/textbee-mcp",
+      "description": "Send and read SMS through your own Android phone and number: send, wait for replies, check delivery, manage webhooks. Hosted with sign-in or local via npx.",
+      "category": "communication",
+      "tags": [],
+      "stars": 3,
+      "last_updated": "2026-12-08T10:26:07Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -5169,6 +5199,16 @@
       "source": "best-of-mcp-servers"
     },
     {
+      "name": "Propheus/digital-atlas",
+      "url": "https://github.com/Propheus/digital-atlas",
+      "description": "Hosted remote MCP server for US location intelligence across 20 tools: demographics, household spending, livability, H3 spatial economics, places, drive/walk trade areas, lookalike area similarity, and site scorecards across all 50 states via Streamable HTTP.",
+      "category": "location-services",
+      "tags": [],
+      "stars": 2,
+      "last_updated": "2026-12-08T06:02:40Z",
+      "source": "best-of-mcp-servers"
+    },
+    {
       "name": "Cliping2077/somnia",
       "url": "https://github.com/Cliping2077/somnia",
       "description": "Local-first long-term memory for AI coding agents such as Claude Code, Codex, Gemini CLI and Cursor. Keeps each memory with the quote it came from, scopes memories per project and client, and lets you review or undo them in a local journal. No model is called by default.",
@@ -5185,7 +5225,27 @@
       "category": "knowledge-and-memory",
       "tags": [],
       "stars": 2,
-      "last_updated": "2026-12-08T11:09:48Z",
+      "last_updated": "2026-12-09T18:21:32Z",
+      "source": "best-of-mcp-servers"
+    },
+    {
+      "name": "sensai-academy/sensai-gsc",
+      "url": "https://github.com/sensai-academy/sensai-gsc",
+      "description": "SensAI GSC: free, MIT-licensed MCP server and CLI for read-only access to Google Search Console. List properties, query performance, export CSV, check sitemaps and inspect indexed URLs.",
+      "category": "marketing",
+      "tags": [],
+      "stars": 2,
+      "last_updated": "2026-12-09T21:05:25Z",
+      "source": "best-of-mcp-servers"
+    },
+    {
+      "name": "alexandre-sarfati/supacrm",
+      "url": "https://github.com/alexandre-sarfati/supacrm",
+      "description": "Open-source CRM your AI assistant reads and writes with two tools, ask and log: one row per person, everything said with them and the reminders you set. It never sends a message. Hosted remote Streamable HTTP server with OAuth 2.1, or self-host with Node and Postgres.",
+      "category": "customer-data-platforms",
+      "tags": [],
+      "stars": 2,
+      "last_updated": "2026-12-09T19:59:57Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -5211,7 +5271,7 @@
       "category": "search-data-extraction",
       "tags": [],
       "stars": 1,
-      "last_updated": "2026-12-08T12:35:14Z",
+      "last_updated": "2026-12-09T10:41:38Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -5301,7 +5361,7 @@
       "category": "os-automation",
       "tags": [],
       "stars": 1,
-      "last_updated": "2026-12-08T11:02:57Z",
+      "last_updated": "2026-12-09T11:03:10Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -5315,23 +5375,23 @@
       "source": "best-of-mcp-servers"
     },
     {
-      "name": "Propheus/digital-atlas",
-      "url": "https://github.com/Propheus/digital-atlas",
-      "description": "Hosted remote MCP server for US location intelligence across 20 tools: demographics, household spending, livability, H3 spatial economics, places, drive/walk trade areas, lookalike area similarity, and site scorecards across all 50 states via Streamable HTTP.",
-      "category": "location-services",
-      "tags": [],
-      "stars": 1,
-      "last_updated": "2026-12-08T06:02:40Z",
-      "source": "best-of-mcp-servers"
-    },
-    {
       "name": "Sky-Enterprises/frostbyte-plugin",
       "url": "https://github.com/Sky-Enterprises/frostbyte-plugin",
       "description": "Plugin for Frostbyte, a hosted project tracker for software built with agents. Its remote MCP server lets the agent read the plan, start and complete tasks, and log decisions and handoff notes back.",
       "category": "workplace-and-productivity",
       "tags": [],
       "stars": 1,
-      "last_updated": "2026-12-08T14:47:37Z",
+      "last_updated": "2026-12-09T07:38:19Z",
+      "source": "best-of-mcp-servers"
+    },
+    {
+      "name": "zcashswap/crypto-swap-no-kyc-mcp",
+      "url": "https://github.com/zcashswap/crypto-swap-no-kyc-mcp",
+      "description": "Remote MCP server and agent skill for crypto swaps with No KYC and no account: any pair among 600+ coins on 60+ networks, such as BTC, ETH, SOL, USDT, USDC, XMR and ZEC. Coin lookup, limits, quotes, address checks, swap creation and status over Streamable HTTP at zcashswap.app, with no API key.",
+      "category": "finance-and-fintech",
+      "tags": [],
+      "stars": 1,
+      "last_updated": "2026-12-09T20:59:47Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -5565,7 +5625,7 @@
       "category": "finance-and-fintech",
       "tags": [],
       "stars": 0,
-      "last_updated": "2026-12-07T02:24:15Z",
+      "last_updated": "2026-12-09T10:38:16Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -5575,7 +5635,7 @@
       "category": "embedded-system",
       "tags": [],
       "stars": 0,
-      "last_updated": "2026-12-08T04:07:04Z",
+      "last_updated": "2026-12-08T22:34:36Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -5585,7 +5645,7 @@
       "category": "knowledge-and-memory",
       "tags": [],
       "stars": 0,
-      "last_updated": "2026-12-07T19:36:37Z",
+      "last_updated": "2026-12-09T05:13:44Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -5605,7 +5665,7 @@
       "category": "monitoring",
       "tags": [],
       "stars": 0,
-      "last_updated": "2026-12-06T21:18:22Z",
+      "last_updated": "2026-12-09T10:28:07Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -5629,6 +5689,16 @@
       "source": "best-of-mcp-servers"
     },
     {
+      "name": "warsang/merovea-agent",
+      "url": "https://github.com/warsang/merovea-agent",
+      "description": "Read-only MCP server for Merovea Cyber assessments, findings, SARIF and reports. Exposes assessment listing and detail, activity, findings, PDF or DOCX reports and SARIF export with a scoped, revocable token.",
+      "category": "security",
+      "tags": [],
+      "stars": 0,
+      "last_updated": "2026-12-08T21:50:41Z",
+      "source": "best-of-mcp-servers"
+    },
+    {
       "name": "data-x-api/dataxapi-mcp",
       "url": "https://github.com/data-x-api/dataxapi-mcp",
       "description": "Hosted and local MCP server for public posts, comments, creators and trends from Douyin, Xiaohongshu, WeChat, TikTok, X and YouTube",
@@ -5645,7 +5715,7 @@
       "category": "social-media",
       "tags": [],
       "stars": 0,
-      "last_updated": "2026-12-08T18:31:42Z",
+      "last_updated": "2026-12-09T21:05:18Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -5835,7 +5905,7 @@
       "category": "workplace-and-productivity",
       "tags": [],
       "stars": 0,
-      "last_updated": "2026-12-08T16:57:11Z",
+      "last_updated": "2026-12-09T01:56:17Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -5975,7 +6045,7 @@
       "category": "search-data-extraction",
       "tags": [],
       "stars": 0,
-      "last_updated": "2026-12-08T01:24:35Z",
+      "last_updated": "2026-12-09T17:14:34Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -6015,7 +6085,7 @@
       "category": "finance-and-fintech",
       "tags": [],
       "stars": 0,
-      "last_updated": "2026-12-08T14:57:48Z",
+      "last_updated": "2026-12-09T17:01:43Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -6035,7 +6105,7 @@
       "category": "finance-and-fintech",
       "tags": [],
       "stars": 0,
-      "last_updated": "2026-12-07T14:51:57Z",
+      "last_updated": "2026-12-09T05:58:41Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -6075,7 +6145,7 @@
       "category": "art-and-culture",
       "tags": [],
       "stars": 0,
-      "last_updated": "2026-12-08T15:30:53Z",
+      "last_updated": "2026-12-09T15:23:33Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -6085,7 +6155,7 @@
       "category": "other-tools-and-integrations",
       "tags": [],
       "stars": 0,
-      "last_updated": "2026-12-07T18:47:03Z",
+      "last_updated": "2026-12-09T09:11:43Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -6095,7 +6165,7 @@
       "category": "monitoring",
       "tags": [],
       "stars": 0,
-      "last_updated": "2026-12-08T12:20:06Z",
+      "last_updated": "2026-12-09T20:10:17Z",
       "source": "best-of-mcp-servers"
     },
     {
@@ -6145,7 +6215,97 @@
       "category": "marketing",
       "tags": [],
       "stars": 0,
-      "last_updated": "2026-12-07T21:27:06Z",
+      "last_updated": "2026-12-08T19:30:11Z",
+      "source": "best-of-mcp-servers"
+    },
+    {
+      "name": "thenexlabs/nixguard-mcp",
+      "url": "https://github.com/thenexlabs/nixguard-mcp",
+      "description": "Hosted MCP server for NixGuard: security alerts, vulnerabilities, endpoints, and SOC 2 and ISO 27001 controls and evidence.",
+      "category": "security",
+      "tags": [],
+      "stars": 0,
+      "last_updated": "2026-12-07T21:53:33Z",
+      "source": "best-of-mcp-servers"
+    },
+    {
+      "name": "buildmvpfast/aiseocrew-plugin",
+      "url": "https://github.com/buildmvpfast/aiseocrew-plugin",
+      "description": "Hosted remote MCP server for SEO on autopilot. Plans articles from real Google searches, writes them in the site's own style with sources and publishes them to WordPress, Shopify, Webflow, Wix, Framer or a coded site, then reports Google results. Also checks pages for AI crawler access and generates llms.txt. OAuth sign-in, Streamable HTTP.",
+      "category": "marketing",
+      "tags": [],
+      "stars": 0,
+      "last_updated": "2026-12-09T15:48:46Z",
+      "source": "best-of-mcp-servers"
+    },
+    {
+      "name": "tekvisions/getmcpindex-mcp",
+      "url": "https://github.com/tekvisions/getmcpindex-mcp",
+      "description": "Read-only search of 35,000+ active MCP servers from getmcpindex.com with install commands for Claude Code, Cursor, Codex and Gemini CLI.",
+      "category": "search-data-extraction",
+      "tags": [],
+      "stars": 0,
+      "last_updated": "2026-12-09T00:51:51Z",
+      "source": "best-of-mcp-servers"
+    },
+    {
+      "name": "pjrpjr/sovereign-tariff-fleet",
+      "url": "https://github.com/pjrpjr/sovereign-tariff-fleet",
+      "description": "Formal Z3 SMT/Optimize US customs tariff (USITC 2026HTSRev24 Ch.99), 19 U.S.C. 1313(j)(2) duty-drawback matching, SAM.gov TAA RFI, CIT catalysts, and US FTZ inverted-tariff MCP server (11 tools).",
+      "category": "finance-and-fintech",
+      "tags": [],
+      "stars": 0,
+      "last_updated": "2026-12-09T11:33:45Z",
+      "source": "best-of-mcp-servers"
+    },
+    {
+      "name": "gogoymh/meta-agentic-mcp",
+      "url": "https://github.com/gogoymh/meta-agentic-mcp",
+      "description": "Universal single-entrypoint MCP hub and shared local daemon exposing only 4 meta-tools across any MCP client, with lightweight AI routing, zero-downtime hot-swap auto-updates, and defense-in-depth security.",
+      "category": "aggregators",
+      "tags": [],
+      "stars": 0,
+      "last_updated": "2026-12-09T14:55:53Z",
+      "source": "best-of-mcp-servers"
+    },
+    {
+      "name": "mintdotgg/mint-agent-skills",
+      "url": "https://github.com/mintdotgg/mint-agent-skills",
+      "description": "Hosted remote Streamable HTTP MCP server and agent skills for AI 3D model generation, GLB revision, and searching 8,573+ free CC0 3D models.",
+      "category": "architecture-and-design",
+      "tags": [],
+      "stars": 0,
+      "last_updated": "2026-12-09T19:51:59Z",
+      "source": "best-of-mcp-servers"
+    },
+    {
+      "name": "Nyria-LLC/nyria-mcp",
+      "url": "https://github.com/Nyria-LLC/nyria-mcp",
+      "description": "Hosted remote MCP server that lets Claude, ChatGPT or Cursor send trade alerts to a Nyria bot, which places each order in your own broker or exchange account. Free paper trading.",
+      "category": "finance-and-fintech",
+      "tags": [],
+      "stars": 0,
+      "last_updated": "2026-12-09T10:53:58Z",
+      "source": "best-of-mcp-servers"
+    },
+    {
+      "name": "norbertlevente/posty-agent",
+      "url": "https://github.com/norbertlevente/posty-agent",
+      "description": "Hosted MCP server for Posty, a Hungarian social media scheduler (Streamable HTTP, OAuth sign-in): plan, write and schedule posts to Facebook, Instagram, TikTok, LinkedIn, YouTube, X, Threads, Pinterest and more from one calendar, with previews, rescheduling, retries and analytics.",
+      "category": "social-media",
+      "tags": [],
+      "stars": 0,
+      "last_updated": "2026-11-20T10:39:47Z",
+      "source": "best-of-mcp-servers"
+    },
+    {
+      "name": "awpthorp/posterly-mcp-server",
+      "url": "https://github.com/awpthorp/posterly-mcp-server",
+      "description": "Validate, schedule and publish social media posts to 18 platforms from any MCP client, with media upload and post analytics.",
+      "category": "social-media",
+      "tags": [],
+      "stars": 0,
+      "last_updated": "2026-12-09T14:22:15Z",
       "source": "best-of-mcp-servers"
     },
     {
