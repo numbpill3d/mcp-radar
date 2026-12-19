@@ -90,5 +90,20 @@
     "stars": 1,
     "last_updated": "2026-07-18T19:27:31Z",
     "source": "supplemental"
+  },
+  {
+    "name": "RunningCompass",
+    "url": "https://github.com/blogmojo/runningcompass-connectors",
+    "description": "Find public running events with RunningCompass at https://www.runningcompass.com/ and retrieve race details through https://mcp.runningcompass.com/mcp. The linked public repository contains client configurations and setup instructions, and the hosted MCP server source is not published.",
+    "category": "search",
+    "tags": [
+      "running",
+      "sports",
+      "events",
+      "remote-mcp"
+    ],
+    "stars": 0,
+    "last_updated": "2026-12-11T13:21:55Z",
+    "source": "supplemental"
   }
 ]
