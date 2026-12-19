@@ -90,5 +90,20 @@
     "stars": 1,
     "last_updated": "2026-07-18T19:27:31Z",
     "source": "supplemental"
+  },
+  {
+    "name": "Gradually AI Benchmarks",
+    "url": "https://github.com/blogmojo/gradually-connectors",
+    "description": "Look up the Meta-Score for language models and the GraduallyBench test results published by Gradually AI at https://www.gradually.ai/ through https://mcp.gradually.ai/mcp. The linked public repository contains client configurations and setup instructions, and the hosted MCP server source is not published.",
+    "category": "ai",
+    "tags": [
+      "llm",
+      "benchmarks",
+      "leaderboard",
+      "remote-mcp"
+    ],
+    "stars": 0,
+    "last_updated": "2026-12-19T16:32:53Z",
+    "source": "supplemental"
   }
 ]
