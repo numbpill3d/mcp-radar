@@ -90,5 +90,20 @@
     "stars": 1,
     "last_updated": "2026-07-18T19:27:31Z",
     "source": "supplemental"
+  },
+  {
+    "name": "Improvado MCP",
+    "url": "https://github.com/tekliner/improvado-mcp",
+    "description": "Queries advertising, web analytics, and CRM data connected to an Improvado workspace so agents can compare spend and conversions across channels. The hosted [Streamable HTTP endpoint](https://ai.improvado.io/experimental/agent/api/mcp-customer/v1/invoke/) uses OAuth and requires an Improvado account. The public repository contains setup files and documentation. I work at Improvado.",
+    "category": "data",
+    "tags": [
+      "marketing-analytics",
+      "advertising",
+      "remote-mcp",
+      "oauth"
+    ],
+    "stars": 0,
+    "last_updated": "2026-12-01T17:25:00Z",
+    "source": "supplemental"
   }
 ]
