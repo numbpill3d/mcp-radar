@@ -90,5 +90,21 @@
     "stars": 1,
     "last_updated": "2026-07-18T19:27:31Z",
     "source": "supplemental"
+  },
+  {
+    "name": "Spec Probe",
+    "url": "https://github.com/Xyzophic/spec-probe",
+    "description": "Compare the allowed outputs of two rules, check small Rattle functions and find counterexamples in bounded integer models. The local Python stdio server and client setup instructions are in integrations/mcp.",
+    "category": "developer-tools",
+    "tags": [
+      "testing",
+      "developer-tools",
+      "specifications",
+      "code-review",
+      "python"
+    ],
+    "stars": 0,
+    "last_updated": "2026-12-19T01:54:08Z",
+    "source": "supplemental"
   }
 ]
