@@ -90,5 +90,21 @@
     "stars": 1,
     "last_updated": "2026-07-18T19:27:31Z",
     "source": "supplemental"
+  },
+  {
+    "name": "MikroTik MCP",
+    "url": "https://github.com/mikrotik-mcp/mikrotik-mcp",
+    "description": "MikroTik MCP connects an MCP client to RouterOS over SSH to inspect routes and compare configuration snapshots across routers. Engineers can also test firewall changes against a local export without connecting to a router.",
+    "category": "developer-tools",
+    "tags": [
+      "mikrotik",
+      "routeros",
+      "network-automation",
+      "ssh",
+      "firewall"
+    ],
+    "stars": 40,
+    "last_updated": "2026-12-22T09:51:02Z",
+    "source": "supplemental"
   }
 ]
