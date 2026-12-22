@@ -90,5 +90,20 @@
     "stars": 1,
     "last_updated": "2026-07-18T19:27:31Z",
     "source": "supplemental"
+  },
+  {
+    "name": "Pangolinfo Amazon Data MCP",
+    "url": "https://github.com/pangolinfo/amazon-data-mcp",
+    "description": "Pangolinfo’s official MCP server exposes Amazon product, search, category, review, seller and best-seller research, plus broader ecommerce and AI-search tools. The public TypeScript package bridges to a hosted Streamable HTTP endpoint; calls require a Pangolinfo API key.",
+    "category": "ecommerce",
+    "tags": [
+      "amazon",
+      "ecommerce",
+      "product-research",
+      "market-data"
+    ],
+    "stars": 1,
+    "last_updated": "2026-12-21T08:14:52Z",
+    "source": "supplemental"
   }
 ]
