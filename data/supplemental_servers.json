@@ -90,5 +90,22 @@
     "stars": 1,
     "last_updated": "2026-07-18T19:27:31Z",
     "source": "supplemental"
+  },
+  {
+    "name": "Selvedge",
+    "url": "https://github.com/masondelan/selvedge",
+    "description": "MIT-licensed local stdio MCP server and CLI that records coding decisions, rejected approaches, and revisit conditions. Version 0.3.21 preserves decision metadata and explicit linked native trails during import into disjoint histories; see https://github.com/masondelan/selvedge/discussions/111 for the precise scope and runnable proof (maintainer submission, AI-assisted).",
+    "category": "developer-tools",
+    "tags": [
+      "mcp",
+      "python",
+      "sqlite",
+      "coding-agents",
+      "decision-memory",
+      "stdio"
+    ],
+    "stars": 30,
+    "last_updated": "2026-12-24T17:59:45Z",
+    "source": "supplemental"
   }
 ]
