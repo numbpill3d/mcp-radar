@@ -8,6 +8,11 @@ name: triage server submission
 on:
   issues:
     types: [opened, edited, reopened, labeled]
+  # Closing a submission PR without merging declines it. This uses
+  # pull_request_target so it still runs when the PR has conflicts; it only ever
+  # checks out the default branch, never the PR's code.
+  pull_request_target:
+    types: [closed]
   workflow_dispatch: {}
   schedule:
     - cron: "41 * * * *"
@@ -18,17 +23,24 @@ permissions:
   contents: write
 
 concurrency:
-  group: triage-server-submission-${{ github.event.issue.number || 'sweep' }}
+  group: triage-server-submission-${{ github.event.issue.number || github.event.pull_request.number || 'sweep' }}
   cancel-in-progress: false
 
 jobs:
   triage:
     runs-on: ubuntu-latest
     if: >-
-      github.event_name != 'issues' ||
-      (github.event.action == 'labeled' &&
-       github.event.label.name == 'server-submission') ||
-      (github.event.action != 'labeled' &&
+      github.event_name == 'schedule' ||
+      github.event_name == 'workflow_dispatch' ||
+      (github.event_name == 'pull_request_target' &&
+       github.event.pull_request.merged == false &&
+       startsWith(github.event.pull_request.head.ref, 'submission/issue-')) ||
+      (github.event_name == 'issues' &&
+       github.event.action == 'labeled' &&
+       (github.event.label.name == 'server-submission' ||
+        github.event.label.name == 'declined')) ||
+      (github.event_name == 'issues' &&
+       github.event.action != 'labeled' &&
        (contains(github.event.issue.labels.*.name, 'server-submission') ||
         (startsWith(github.event.issue.title, '[Server]') &&
          contains(github.event.issue.body, '### GitHub repository URL'))))
@@ -42,7 +54,11 @@ jobs:
         with:
           github-token: ${{ secrets.GITHUB_TOKEN }}
           script: |
-            const { run } = require('./.github/scripts/triage-submission.js');
+            const { declineClosedPull, run } = require('./.github/scripts/triage-submission.js');
+            if (context.eventName === 'pull_request_target') {
+              await declineClosedPull({ github, context, core });
+              return;
+            }
             if (context.eventName === 'issues') {
               await run({ github, context, core });
               return;
@@ -57,17 +73,22 @@ jobs:
             });
             const repository = await github.rest.repos.get(context.repo);
             const failures = [];
-            for (const issue of issues.filter(item => !item.pull_request)) {
-              const issueContext = {
-                ...context,
-                repo: context.repo,
-                payload: { issue, repository: repository.data },
-              };
+            for (const listed of issues.filter(item => !item.pull_request)) {
               try {
+                // Re-read each issue: it may have been declined or closed since the sweep began.
+                const { data: issue } = await github.rest.issues.get({
+                  ...context.repo,
+                  issue_number: listed.number,
+                });
+                const issueContext = {
+                  ...context,
+                  repo: context.repo,
+                  payload: { issue, repository: repository.data },
+                };
                 await run({ github, context: issueContext, core });
               } catch (error) {
-                failures.push(`#${issue.number}: ${error.message}`);
-                core.warning(`triage failed for #${issue.number}: ${error.message}`);
+                failures.push(`#${listed.number}: ${error.message}`);
+                core.warning(`triage failed for #${listed.number}: ${error.message}`);
               }
             }
             if (failures.length) {

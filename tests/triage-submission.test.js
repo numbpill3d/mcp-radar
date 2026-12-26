@@ -5,6 +5,8 @@ const {
   parseSubmission,
   canonicalGitHubRepo,
   closeOpenSubmissionPulls,
+  declineClosedPull,
+  run,
   findPendingDuplicate,
   isSubmissionIssue,
   submissionFingerprint,
@@ -226,4 +228,132 @@ test("finds duplicate repositories already proposed by another open submission P
     pullNumber: 22,
     server: { name: "Agent QA", url: "https://github.com/vostride/agent-qa" },
   });
+});
+
+const REPO = { owner: "numbpill3d", repo: "mcp-radar" };
+const core = { info() {}, warning() {} };
+
+function httpError(status) {
+  return Object.assign(new Error(`HTTP ${status}`), { status });
+}
+
+// Records every write; anything not stubbed throws if it is called.
+function fakeGitHub({ issue, openPulls = [], repos = {} }) {
+  const writes = [];
+  const record = (name) => async (args) => {
+    writes.push([name, args]);
+    return { data: {} };
+  };
+  const listPulls = Symbol("pulls.list");
+  const listComments = Symbol("issues.listComments");
+  return {
+    writes,
+    paginate: async (method) => (method === listPulls ? openPulls : []),
+    rest: {
+      issues: {
+        listComments,
+        get: async () => {
+          if (!issue) throw httpError(404);
+          return { data: issue };
+        },
+        getLabel: async () => ({ data: {} }),
+        addLabels: record("addLabels"),
+        createComment: record("createComment"),
+        update: record("issues.update"),
+      },
+      pulls: { list: listPulls, update: record("pulls.update") },
+      repos,
+    },
+  };
+}
+
+function closedPull(overrides = {}, sender = { type: "User" }) {
+  return {
+    repo: REPO,
+    payload: {
+      sender,
+      pull_request: {
+        number: 38,
+        merged: false,
+        head: { ref: "submission/issue-37", repo: { full_name: "numbpill3d/mcp-radar" } },
+        ...overrides,
+      },
+    },
+  };
+}
+
+test("closing a submission PR unmerged declines and closes its issue", async () => {
+  const github = fakeGitHub({ issue: { number: 37, state: "open" } });
+  await declineClosedPull({ github, context: closedPull(), core });
+  assert.deepEqual(github.writes.map(([name]) => name), [
+    "addLabels",
+    "createComment",
+    "issues.update",
+  ]);
+  assert.deepEqual(github.writes[0][1].labels, ["declined"]);
+  assert.match(github.writes[1][1].body, /#38/);
+  assert.equal(github.writes[2][1].issue_number, 37);
+  assert.equal(github.writes[2][1].state, "closed");
+  assert.equal(github.writes[2][1].state_reason, "not_planned");
+});
+
+test("merges, bot closures, forks, other branches and closed issues are not declines", async () => {
+  const open = { number: 37, state: "open" };
+  const cases = [
+    [open, closedPull({ merged: true })],
+    [open, closedPull({}, { type: "Bot" })],
+    [open, closedPull({ head: { ref: "submission/issue-37", repo: { full_name: "attacker/fork" } } })],
+    [open, closedPull({ head: { ref: "feature/x", repo: { full_name: "numbpill3d/mcp-radar" } } })],
+    [{ number: 37, state: "closed" }, closedPull()],
+    [null, closedPull()],
+  ];
+  for (const [issue, context] of cases) {
+    const github = fakeGitHub({ issue });
+    await declineClosedPull({ github, context, core });
+    assert.deepEqual(github.writes, []);
+  }
+});
+
+test("a declined submission is never proposed again, and its open PR is closed", async () => {
+  const github = fakeGitHub({
+    openPulls: [
+      { number: 95, head: { ref: "submission/issue-37", repo: { full_name: "numbpill3d/mcp-radar" } } },
+    ],
+  });
+  const issue = {
+    number: 37,
+    state: "open",
+    title: "[Server] X",
+    body: completeBody,
+    labels: [{ name: "server-submission" }, { name: "declined" }],
+  };
+  await run({ github, context: { repo: REPO, payload: { issue } }, core });
+  assert.deepEqual(github.writes, [
+    ["pulls.update", { ...REPO, pull_number: 95, state: "closed" }],
+  ]);
+});
+
+test("a closed submission is left alone", async () => {
+  const github = fakeGitHub({});
+  const issue = { number: 37, state: "closed", title: "[Server] X", body: completeBody, labels: ["server-submission"] };
+  await run({ github, context: { repo: REPO, payload: { issue } }, core });
+  assert.deepEqual(github.writes, []);
+});
+
+test("rejects a repository without a README", async () => {
+  const github = fakeGitHub({
+    repos: {
+      get: async () => ({
+        data: { owner: { login: "vostride" }, name: "agent-qa", full_name: "vostride/agent-qa" },
+      }),
+      getReadme: async () => {
+        throw httpError(404);
+      },
+    },
+  });
+  const issue = { number: 5, state: "open", title: "[Server] X", body: completeBody, labels: ["server-submission"] };
+  await run({ github, context: { repo: REPO, payload: { issue } }, core });
+  assert.deepEqual(github.writes.map(([name]) => name), ["addLabels", "createComment"]);
+  assert.deepEqual(github.writes[0][1].labels, ["invalid"]);
+  assert.match(github.writes[1][1].body, /needs a README/);
 });

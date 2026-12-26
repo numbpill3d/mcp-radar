@@ -15,6 +15,9 @@ const CATEGORIES = [
   "other",
 ];
 
+const DECLINED_LABEL = "declined";
+const SUBMISSION_BRANCH = /^submission\/issue-(\d+)$/;
+
 function field(body, name) {
   const escaped = name.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
   const match = String(body || "").match(
@@ -234,6 +237,62 @@ async function closeOpenSubmissionPulls(github, repo, base, issueNumber) {
   );
 }
 
+// A maintainer closing a submission PR without merging means "no". Record that
+// on the issue and close it, so the hourly sweep does not open a new PR.
+async function declineClosedPull({ github, context, core }) {
+  const repo = context.repo;
+  const pull = context.payload.pull_request;
+  const match = SUBMISSION_BRANCH.exec(pull?.head?.ref || "");
+  const sameRepository =
+    String(pull?.head?.repo?.full_name || "").toLowerCase() ===
+    `${repo.owner}/${repo.repo}`.toLowerCase();
+  if (!match || !sameRepository || pull.merged || context.payload.sender?.type === "Bot") {
+    core.info("Not a submission PR closed by a maintainer; nothing to do.");
+    return;
+  }
+
+  const issueNumber = Number(match[1]);
+  let issue;
+  try {
+    issue = (await github.rest.issues.get({ ...repo, issue_number: issueNumber })).data;
+  } catch (error) {
+    if (error.status === 404 || error.status === 410) {
+      core.info(`Issue #${issueNumber} no longer exists.`);
+      return;
+    }
+    throw error;
+  }
+  if (issue.state === "closed") {
+    core.info(`Issue #${issueNumber} is already closed.`);
+    return;
+  }
+
+  await ensureLabel(
+    github,
+    repo,
+    DECLINED_LABEL,
+    "cccccc",
+    "submission declined by a maintainer; the bot will not reopen it",
+  );
+  await github.rest.issues.addLabels({
+    ...repo,
+    issue_number: issueNumber,
+    labels: [DECLINED_LABEL],
+  });
+  await setStatus(
+    github,
+    repo,
+    issueNumber,
+    `Not added to the directory. See #${pull.number} for the maintainer's decision, and the [listing rules](https://github.com/${repo.owner}/${repo.repo}#what-gets-listed).`,
+  );
+  await github.rest.issues.update({
+    ...repo,
+    issue_number: issueNumber,
+    state: "closed",
+    state_reason: "not_planned",
+  });
+}
+
 async function findPendingDuplicate(
   github,
   repo,
@@ -281,6 +340,16 @@ async function run({ github, context, core }) {
   const issueNumber = issue.number;
   const base = context.payload.repository?.default_branch || "main";
   const branch = `submission/issue-${issueNumber}`;
+
+  if (labelNames(issue).includes(DECLINED_LABEL)) {
+    core.info(`Submission #${issueNumber} was declined; closing any open PR for it.`);
+    await closeOpenSubmissionPulls(github, repo, base, issueNumber);
+    return;
+  }
+  if (issue.state === "closed") {
+    core.info(`Submission #${issueNumber} is closed; nothing to do.`);
+    return;
+  }
 
   await ensureLabel(
     github,
@@ -351,6 +420,20 @@ async function run({ github, context, core }) {
   if (metadata.private || metadata.disabled) {
     await reject(["The GitHub repository must be public and accessible."]);
     return;
+  }
+  try {
+    await github.rest.repos.getReadme({
+      owner: metadata.owner.login,
+      repo: metadata.name,
+    });
+  } catch (error) {
+    if (error.status === 404) {
+      await reject([
+        "The repository needs a README that explains how to install or connect to the server.",
+      ]);
+      return;
+    }
+    throw error;
   }
 
   const canonical = {
@@ -503,6 +586,7 @@ module.exports = {
   CATEGORIES,
   canonicalGitHubRepo,
   closeOpenSubmissionPulls,
+  declineClosedPull,
   findPendingDuplicate,
   isSubmissionIssue,
   parseSubmission,

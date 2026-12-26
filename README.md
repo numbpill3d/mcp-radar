@@ -51,6 +51,7 @@ anyone can submit an mcp server — no PR skills required.
      omits the template label, then applies `server-submission` itself
    - validates the repo is a real, public github repo
    - fetches live metadata (stars, last push)
+   - checks that the repo has a README
    - rejects duplicates already in the directory (one status comment + `invalid` label)
    - opens a pull request adding the entry to `data/supplemental_servers.json`
    - safely revalidates edited/reopened issues and updates the same branch, PR,
@@ -60,6 +61,22 @@ anyone can submit an mcp server — no PR skills required.
 4. a maintainer reviews + merges the PR. merging closes the submission issue and
    feeds the next daily `update data` run, which regenerates `servers.json`. You
    can also run the `update data` workflow manually to publish immediately.
+
+### what gets listed
+
+- a working mcp server that people can install or connect to today.
+- a README that says what it does and how to set it up.
+- a description of what the server does, not a sales pitch. paid servers are fine
+  if the price or account requirement is clear.
+
+not listed: ads for a service with little or no mcp use, resold access to ai
+models, and repos that tell people not to install them.
+
+### declining a submission (maintainers)
+
+close its pull request without merging. the bot then labels the issue `declined`,
+closes it, and won't open another pull request. to reconsider, remove the
+`declined` label and then reopen the issue.
 
 hand-added servers live in `data/supplemental_servers.json` (source:
 `"supplemental"`); the upstream `best-of-mcp-servers` list is merged on top
