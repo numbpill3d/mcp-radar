@@ -90,5 +90,452 @@
     "stars": 1,
     "last_updated": "2026-07-18T19:27:31Z",
     "source": "supplemental"
+  },
+  {
+    "name": "aident-loadout",
+    "url": "https://github.com/Aident-AI/aident-skill",
+    "description": "Aident Loadout is a remote MCP server that connects Codex, Claude Code, Cursor, ChatGPT and other MCP clients to 1,000+ apps and 400+ expert-built Skills through one setup. OAuth in the browser, credentials in Aident Vault, one usage balance, and a full audit trail. Endpoint: https://loadout.aident.ai/mcp (Streamable HTTP + OAuth). Site: https://aident.ai.",
+    "category": "productivity",
+    "tags": [
+      "mcp",
+      "remote-mcp",
+      "agents",
+      "integrations",
+      "oauth",
+      "vault",
+      "skills",
+      "composio-alternative"
+    ],
+    "stars": 5,
+    "last_updated": "2026-09-05T02:55:05Z",
+    "source": "supplemental"
+  },
+  {
+    "name": "Autoposting MCP",
+    "url": "https://github.com/Autoposting-ai/autoposting-cli",
+    "description": "TypeScript stdio MCP server for AI content drafting, carousel creation, video clipping jobs, and social scheduling/publishing through the Autoposting API. The client implementation is MIT licensed; product features require paid Autoposting workspace access and publishing requires connected social accounts.",
+    "category": "social-media",
+    "tags": [
+      "social-media",
+      "scheduling",
+      "publishing",
+      "carousel",
+      "video-clipping",
+      "typescript",
+      "stdio"
+    ],
+    "stars": 0,
+    "last_updated": "2026-09-28T10:46:52Z",
+    "source": "supplemental"
+  },
+  {
+    "name": "Hyperconsciousness",
+    "url": "https://github.com/louis030195/hyperconsciousness",
+    "description": "Developer-alpha Rust MCP server and CLI for encrypted, append-only knowledge records. Scoped, expiring grants control agent access by record kind, tags and sensitivity.",
+    "category": "data",
+    "tags": [
+      "memory",
+      "knowledge",
+      "local-first",
+      "encryption",
+      "rust"
+    ],
+    "stars": 3,
+    "last_updated": "2026-09-30T18:23:41Z",
+    "source": "supplemental"
+  },
+  {
+    "name": "CorpusIQ",
+    "url": "https://github.com/CorpusIQ/corpusiq-docs",
+    "description": "MCP server for business operators — connects AI agents to ecommerce platforms, analytics, marketing tools, and operational data. Production-grade with 65+ tools for Shopify, analytics, email, SEO, and team collaboration.",
+    "category": "ecommerce",
+    "tags": [
+      "ecommerce",
+      "business-operations",
+      "analytics",
+      "shopify",
+      "marketing",
+      "saas"
+    ],
+    "stars": 26,
+    "last_updated": "2026-10-26T19:47:24Z",
+    "source": "supplemental"
+  },
+  {
+    "name": "Kilobat CLI",
+    "url": "https://github.com/72-Hands/kilobat-cli",
+    "description": "I built Kilobat CLI, a GPL-3.0-only macOS network diagnostics CLI with a locally run stdio MCP server. The separate Kilobat desktop app is proprietary.",
+    "category": "developer-tools",
+    "tags": [
+      "macos",
+      "networking",
+      "diagnostics",
+      "stdio"
+    ],
+    "stars": 8,
+    "last_updated": "2026-12-10T10:49:24Z",
+    "source": "supplemental"
+  },
+  {
+    "name": "Imagera MCP",
+    "url": "https://github.com/alexadams6ix/imagera-skills",
+    "description": "I work on Imagera. This repo holds the client configs and 37 agent skills for Imagera's hosted remote MCP server (`https://mcp.imagera.ai/mcp`, Streamable HTTP, OAuth sign-in): image, video, voice and music generation and editing, with a cost estimate before each run. MIT repo; the hosted service is paid (Imagera credits).",
+    "category": "ai",
+    "tags": [
+      "image-generation",
+      "video-generation",
+      "text-to-speech",
+      "music",
+      "remote"
+    ],
+    "stars": 2,
+    "last_updated": "2026-11-07T03:30:28Z",
+    "source": "supplemental"
+  },
+  {
+    "name": "Poptin MCP",
+    "url": "https://github.com/Poptin-LTD/Poptin-MCP",
+    "description": "Poptin’s hosted MCP server lets connected AI assistants draft email campaigns, analyze popup and form performance, and build audience segments. The server uses Streamable HTTP and OAuth; see the [setup guide](https://developers.poptin.com/docs/mcp).",
+    "category": "ecommerce",
+    "tags": [
+      "email-marketing",
+      "popups",
+      "forms",
+      "segmentation",
+      "remote-mcp"
+    ],
+    "stars": 36,
+    "last_updated": "2026-11-25T09:20:30Z",
+    "source": "supplemental"
+  },
+  {
+    "name": "Agentkit MCP",
+    "url": "https://github.com/agikits/agentkit-cli",
+    "description": "Manage and inspect Agentkit agents, knowledge sources, and conversations from an MCP client. The hosted endpoint uses workspace OAuth. The npm package also provides a local stdio server that uses a workspace API key. Read-only tools are available by default.",
+    "category": "developer-tools",
+    "tags": [
+      "agentkit",
+      "agent-management",
+      "knowledge-base",
+      "customer-support"
+    ],
+    "stars": 0,
+    "last_updated": "2026-11-26T01:15:40Z",
+    "source": "supplemental"
+  },
+  {
+    "name": "Penfield",
+    "url": "https://github.com/penfieldlabs/penfield-mcp",
+    "description": "Find saved project decisions and open their source records across AI assistants. The hosted MCP server uses Streamable HTTP and browser OAuth.",
+    "category": "productivity",
+    "tags": [
+      "memory",
+      "knowledge-graph",
+      "oauth",
+      "streamable-http"
+    ],
+    "stars": 6,
+    "last_updated": "2026-11-26T13:28:13Z",
+    "source": "supplemental"
+  },
+  {
+    "name": "CTXVYR",
+    "url": "https://github.com/mmxb88/CTXVYR-public",
+    "description": "Experimental local-first context optimization and cognitive integrity engine for AI agents, with a downloadable Python wheel and a local stdio MCP interface. Requires an existing local project journal and session configuration; not a hosted endpoint. Created by Maher Daoud Brikci. MIT License. Copyright (c) 2026 Maher Daoud Brikci.",
+    "category": "ai",
+    "tags": [
+      "mcp",
+      "context engineering",
+      "AI memory",
+      "Python",
+      "SQLite",
+      "local-first"
+    ],
+    "stars": 0,
+    "last_updated": "2026-12-04T04:12:51Z",
+    "source": "supplemental"
+  },
+  {
+    "name": "Improvado MCP",
+    "url": "https://github.com/tekliner/improvado-mcp",
+    "description": "Queries advertising, web analytics, and CRM data connected to an Improvado workspace so agents can compare spend and conversions across channels. The hosted [Streamable HTTP endpoint](https://ai.improvado.io/experimental/agent/api/mcp-customer/v1/invoke/) uses OAuth and requires an Improvado account. The public repository contains setup files and documentation. I work at Improvado.",
+    "category": "data",
+    "tags": [
+      "marketing-analytics",
+      "advertising",
+      "remote-mcp",
+      "oauth"
+    ],
+    "stars": 0,
+    "last_updated": "2026-12-01T17:25:00Z",
+    "source": "supplemental"
+  },
+  {
+    "name": "RunningCompass",
+    "url": "https://github.com/blogmojo/runningcompass-connectors",
+    "description": "Find public running events with RunningCompass at https://www.runningcompass.com/ and retrieve race details through https://mcp.runningcompass.com/mcp. The linked public repository contains client configurations and setup instructions, and the hosted MCP server source is not published.",
+    "category": "search",
+    "tags": [
+      "running",
+      "sports",
+      "events",
+      "remote-mcp"
+    ],
+    "stars": 0,
+    "last_updated": "2026-12-11T13:21:55Z",
+    "source": "supplemental"
+  },
+  {
+    "name": "Lead Scorer MCP",
+    "url": "https://github.com/nymphar-ai/lead-scorer-plugin",
+    "description": "Run B2B marketing and sales from an AI agent in one OAuth-connected Lead Scorer workspace: monitor posts and comments, schedule approved LinkedIn content, qualify prospects, prepare outreach, and track opportunities through closing. The official hosted Streamable HTTP endpoint is https://mcp.lead-scorer.com/mcp, with an install guide at https://lead-scorer.com/docs/mcp and 32 workflow skills in the publisher’s plugin.",
+    "category": "productivity",
+    "tags": [
+      "marketing",
+      "sales",
+      "CRM",
+      "social-listening",
+      "LinkedIn",
+      "OAuth",
+      "remote"
+    ],
+    "stars": 0,
+    "last_updated": "2026-12-12T10:51:31Z",
+    "source": "supplemental"
+  },
+  {
+    "name": "Coherta",
+    "url": "https://github.com/Coherta/cursor",
+    "description": "[Coherta](https://www.coherta.com/uk) lets sales teams review B2B campaigns, lead lists and LinkedIn analytics via OAuth at https://mcp.coherta.com/mcp. Coherta/cursor provides the official client setup for this hosted server.",
+    "category": "social-media",
+    "tags": [
+      "sales",
+      "linkedin",
+      "crm",
+      "analytics",
+      "oauth"
+    ],
+    "stars": 0,
+    "last_updated": "2026-12-13T02:32:53Z",
+    "source": "supplemental"
+  },
+  {
+    "name": "Graviola",
+    "url": "https://github.com/heuv-technologies/graviola",
+    "description": "Official hosted remote MCP server for professional people search and available contact data. Supports AI-assisted B2B prospecting and candidate sourcing with OAuth or API-key authentication.",
+    "category": "data",
+    "tags": [
+      "people-search",
+      "contact-data",
+      "b2b-prospecting",
+      "enrichment"
+    ],
+    "stars": 146,
+    "last_updated": "2026-12-14T21:45:21Z",
+    "source": "supplemental"
+  },
+  {
+    "name": "Angel Mail",
+    "url": "https://github.com/PirateKing44/Angel-Mail",
+    "description": "Search Gmail, sort conversations, draft replies for review and set follow-up reminders. Self-host the open-source server or connect to the paid hosted service over Streamable HTTP.",
+    "category": "productivity",
+    "tags": [
+      "gmail",
+      "email",
+      "self-hosted",
+      "drafts",
+      "reminders"
+    ],
+    "stars": 1,
+    "last_updated": "2026-12-17T14:56:35Z",
+    "source": "supplemental"
+  },
+  {
+    "name": "Shuffle",
+    "url": "https://github.com/cherry-nft/shuffle-mcp",
+    "description": "Shuffle lets assistants turn photos into videos, review captions and automatically cross-post approved content to Instagram, TikTok and YouTube. The GitHub repository contains client setup files for the hosted OAuth server.",
+    "category": "social-media",
+    "tags": [
+      "social-media",
+      "video-generation",
+      "publishing",
+      "scheduling",
+      "oauth"
+    ],
+    "stars": 0,
+    "last_updated": "2026-12-18T02:39:42Z",
+    "source": "supplemental"
+  },
+  {
+    "name": "Spec Probe",
+    "url": "https://github.com/Xyzophic/spec-probe",
+    "description": "Compare the allowed outputs of two rules, check small Rattle functions and find counterexamples in bounded integer models. The local Python stdio server and client setup instructions are in integrations/mcp.",
+    "category": "developer-tools",
+    "tags": [
+      "testing",
+      "developer-tools",
+      "specifications",
+      "code-review",
+      "python"
+    ],
+    "stars": 0,
+    "last_updated": "2026-12-19T01:54:08Z",
+    "source": "supplemental"
+  },
+  {
+    "name": "Gradually AI Benchmarks",
+    "url": "https://github.com/blogmojo/gradually-connectors",
+    "description": "Look up the Meta-Score for language models and the GraduallyBench test results published by Gradually AI at https://www.gradually.ai/ through https://mcp.gradually.ai/mcp. The linked public repository contains client configurations and setup instructions, and the hosted MCP server source is not published.",
+    "category": "ai",
+    "tags": [
+      "llm",
+      "benchmarks",
+      "leaderboard",
+      "remote-mcp"
+    ],
+    "stars": 0,
+    "last_updated": "2026-12-19T16:32:53Z",
+    "source": "supplemental"
+  },
+  {
+    "name": "Open Research Hub",
+    "url": "https://github.com/anoopjhn02-hue/open-research-hub",
+    "description": "Open Research Hub is a local MCP server for searching open-access papers, finding associated code and datasets, and tracing claims back to source passages. It runs over stdio and can export references in BibTeX and RIS.",
+    "category": "search",
+    "tags": [
+      "research",
+      "open-access",
+      "citations",
+      "openalex",
+      "literature-search"
+    ],
+    "stars": 0,
+    "last_updated": "2026-12-19T19:14:45Z",
+    "source": "supplemental"
+  },
+  {
+    "name": "filltrace-mcp",
+    "url": "https://github.com/edtool79-collab/filltrace-mcp",
+    "description": "Read-only Polymarket research for agents. Inspect settlement terms, check available liquidity and estimate fees without a wallet or trade execution.",
+    "category": "finance",
+    "tags": [
+      "polymarket",
+      "prediction-markets",
+      "order-book",
+      "market-data"
+    ],
+    "stars": 0,
+    "last_updated": "2026-12-19T19:48:45Z",
+    "source": "supplemental"
+  },
+  {
+    "name": "OrkasVideoStudio",
+    "url": "https://github.com/Orkas-AI/Orkas-VideoStudio",
+    "description": "MIT-licensed local stdio MCP server for video production from a coding agent. Its tools prepare editable HTML motion scenes, trim and caption footage, render MP4 and validate the delivered video.",
+    "category": "developer-tools",
+    "tags": [
+      "video-editing",
+      "motion-graphics",
+      "rendering",
+      "stdio"
+    ],
+    "stars": 699,
+    "last_updated": "2026-12-13T10:19:50Z",
+    "source": "supplemental"
+  },
+  {
+    "name": "chainfold-hourloom",
+    "url": "https://github.com/NikitaPichuev/chainfold-hourloom",
+    "description": "Read-only MCP tools compare EVM network IDs and find common meeting hours across time zones, including DST changes. The repository provides the plugin and connection settings for the hosted service.",
+    "category": "developer-tools",
+    "tags": [
+      "evm",
+      "chain-id",
+      "time-zones",
+      "scheduling",
+      "release-planning"
+    ],
+    "stars": 0,
+    "last_updated": "2026-12-20T18:47:06Z",
+    "source": "supplemental"
+  },
+  {
+    "name": "hirepulse-mcp",
+    "url": "https://github.com/edtool79-collab/hirepulse-mcp",
+    "description": "Company research for AI agents from a domain: technology stack, hiring signals, open jobs, Google Ads and published contacts. Free sandbox and daily free calls; paid results via x402 USDC on Base. Remote streamable HTTP: https://gethirepulse.xyz/mcp?profile=b2b (9 tools) or https://gethirepulse.xyz/mcp (27 tools); local: npx -y hirepulse-mcp.\n\nDisclosure: I am the owner/maintainer of HirePulse (edtool79-collab) submitting my own server.",
+    "category": "data",
+    "tags": [
+      "hiring-signals",
+      "company-research",
+      "lead-enrichment",
+      "b2b",
+      "x402"
+    ],
+    "stars": 2,
+    "last_updated": "2026-12-20T20:20:36Z",
+    "source": "supplemental"
+  },
+  {
+    "name": "Pangolinfo Amazon Data MCP",
+    "url": "https://github.com/pangolinfo/amazon-data-mcp",
+    "description": "Pangolinfo’s official MCP server exposes Amazon product, search, category, review, seller and best-seller research, plus broader ecommerce and AI-search tools. The public TypeScript package bridges to a hosted Streamable HTTP endpoint; calls require a Pangolinfo API key.",
+    "category": "ecommerce",
+    "tags": [
+      "amazon",
+      "ecommerce",
+      "product-research",
+      "market-data"
+    ],
+    "stars": 1,
+    "last_updated": "2026-12-21T08:14:52Z",
+    "source": "supplemental"
+  },
+  {
+    "name": "MikroTik MCP",
+    "url": "https://github.com/mikrotik-mcp/mikrotik-mcp",
+    "description": "MikroTik MCP connects an MCP client to RouterOS over SSH to inspect routes and compare configuration snapshots across routers. Engineers can also test firewall changes against a local export without connecting to a router.",
+    "category": "developer-tools",
+    "tags": [
+      "mikrotik",
+      "routeros",
+      "network-automation",
+      "ssh",
+      "firewall"
+    ],
+    "stars": 40,
+    "last_updated": "2026-12-22T09:51:02Z",
+    "source": "supplemental"
+  },
+  {
+    "name": "whichprogram",
+    "url": "https://github.com/blogmojo/whichprogram-connectors",
+    "description": "Find affiliate programs by country or network and compare commissions, cookie windows and payout terms in English or German at https://www.whichprogram.com/en. The read-only MCP endpoint is https://www.whichprogram.com/mcp and the repository contains client configurations and the registry manifest for the hosted service.",
+    "category": "search",
+    "tags": [
+      "affiliate-marketing",
+      "ecommerce",
+      "search",
+      "remote-mcp"
+    ],
+    "stars": 0,
+    "last_updated": "2026-12-23T06:47:23Z",
+    "source": "supplemental"
+  },
+  {
+    "name": "Selvedge",
+    "url": "https://github.com/masondelan/selvedge",
+    "description": "MIT-licensed local stdio MCP server and CLI that records coding decisions, rejected approaches, and revisit conditions. Version 0.3.21 preserves decision metadata and explicit linked native trails during import into disjoint histories; see https://github.com/masondelan/selvedge/discussions/111 for the precise scope and runnable proof (maintainer submission, AI-assisted).",
+    "category": "developer-tools",
+    "tags": [
+      "mcp",
+      "python",
+      "sqlite",
+      "coding-agents",
+      "decision-memory",
+      "stdio"
+    ],
+    "stars": 30,
+    "last_updated": "2026-12-24T17:59:45Z",
+    "source": "supplemental"
   }
 ]
