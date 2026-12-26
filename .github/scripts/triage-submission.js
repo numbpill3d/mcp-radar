@@ -16,7 +16,6 @@ const CATEGORIES = [
 ];
 
 const DECLINED_LABEL = "declined";
-const SUBMISSION_BRANCH = /^submission\/issue-(\d+)$/;
 
 function field(body, name) {
   const escaped = name.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
@@ -238,35 +237,29 @@ async function closeOpenSubmissionPulls(github, repo, base, issueNumber) {
 }
 
 // A maintainer closing a submission PR without merging means "no". Record that
-// on the issue and close it, so the hourly sweep does not open a new PR.
-async function declineClosedPull({ github, context, core }) {
-  const repo = context.repo;
-  const pull = context.payload.pull_request;
-  const match = SUBMISSION_BRANCH.exec(pull?.head?.ref || "");
-  const sameRepository =
-    String(pull?.head?.repo?.full_name || "").toLowerCase() ===
-    `${repo.owner}/${repo.repo}`.toLowerCase();
-  if (!match || !sameRepository || pull.merged || context.payload.sender?.type === "Bot") {
-    core.info("Not a submission PR closed by a maintainer; nothing to do.");
-    return;
-  }
+// on the issue and close it, instead of opening a new PR. Returns true if the
+// submission was declined.
+async function declineIfPullClosedByMaintainer({ github, repo, base, issueNumber, core }) {
+  const { data: pulls } = await github.rest.pulls.list({
+    ...repo,
+    state: "all",
+    head: `${repo.owner}:submission/issue-${issueNumber}`,
+    base,
+    sort: "created",
+    direction: "desc",
+    per_page: 1,
+  });
+  const pull = pulls[0];
+  if (!pull || pull.state !== "closed" || pull.merged_at) return false;
+  // Only the issues API says who closed a PR. The bot also closes PRs itself
+  // when an edited submission stops validating, and that is not a decline.
+  const { data: closed } = await github.rest.issues.get({
+    ...repo,
+    issue_number: pull.number,
+  });
+  if (closed.closed_by?.type !== "User") return false;
 
-  const issueNumber = Number(match[1]);
-  let issue;
-  try {
-    issue = (await github.rest.issues.get({ ...repo, issue_number: issueNumber })).data;
-  } catch (error) {
-    if (error.status === 404 || error.status === 410) {
-      core.info(`Issue #${issueNumber} no longer exists.`);
-      return;
-    }
-    throw error;
-  }
-  if (issue.state === "closed") {
-    core.info(`Issue #${issueNumber} is already closed.`);
-    return;
-  }
-
+  core.info(`Submission #${issueNumber} was declined in #${pull.number}.`);
   await ensureLabel(
     github,
     repo,
@@ -291,6 +284,7 @@ async function declineClosedPull({ github, context, core }) {
     state: "closed",
     state_reason: "not_planned",
   });
+  return true;
 }
 
 async function findPendingDuplicate(
@@ -348,6 +342,13 @@ async function run({ github, context, core }) {
   }
   if (issue.state === "closed") {
     core.info(`Submission #${issueNumber} is closed; nothing to do.`);
+    return;
+  }
+  // Reopening the issue is how a maintainer asks for another look.
+  if (
+    context.payload.action !== "reopened" &&
+    (await declineIfPullClosedByMaintainer({ github, repo, base, issueNumber, core }))
+  ) {
     return;
   }
 
@@ -586,7 +587,7 @@ module.exports = {
   CATEGORIES,
   canonicalGitHubRepo,
   closeOpenSubmissionPulls,
-  declineClosedPull,
+  declineIfPullClosedByMaintainer,
   findPendingDuplicate,
   isSubmissionIssue,
   parseSubmission,

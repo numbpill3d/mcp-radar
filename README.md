@@ -74,8 +74,8 @@ models, and repos that tell people not to install them.
 
 ### declining a submission (maintainers)
 
-close its pull request without merging. the bot then labels the issue `declined`,
-closes it, and won't open another pull request. to reconsider, remove the
+close its pull request without merging. within about an hour the bot labels the
+issue `declined`, closes it, and won't open another pull request. to reconsider, remove the
 `declined` label and then reopen the issue.
 
 hand-added servers live in `data/supplemental_servers.json` (source:
