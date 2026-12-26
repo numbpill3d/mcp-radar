@@ -5,10 +5,10 @@ const {
   parseSubmission,
   canonicalGitHubRepo,
   closeOpenSubmissionPulls,
-  declineClosedPull,
   run,
   findPendingDuplicate,
   isSubmissionIssue,
+  declineIfPullClosedByMaintainer,
   submissionFingerprint,
   validateSubmission,
   statusMarker,
@@ -238,58 +238,62 @@ function httpError(status) {
 }
 
 // Records every write; anything not stubbed throws if it is called.
-function fakeGitHub({ issue, openPulls = [], repos = {} }) {
+function fakeGitHub({ latestPull, closedBy, openPulls = [], repos = {} }) {
   const writes = [];
   const record = (name) => async (args) => {
     writes.push([name, args]);
     return { data: {} };
   };
-  const listPulls = Symbol("pulls.list");
   const listComments = Symbol("issues.listComments");
+  const list = async (args) => {
+    assert.equal(args.head, "numbpill3d:submission/issue-37");
+    return { data: latestPull ? [latestPull] : [] };
+  };
   return {
     writes,
-    paginate: async (method) => (method === listPulls ? openPulls : []),
+    paginate: async (method) => (method === list ? openPulls : []),
     rest: {
       issues: {
         listComments,
-        get: async () => {
-          if (!issue) throw httpError(404);
-          return { data: issue };
+        get: async ({ issue_number }) => {
+          assert.equal(issue_number, latestPull.number);
+          return { data: { closed_by: closedBy } };
         },
         getLabel: async () => ({ data: {} }),
         addLabels: record("addLabels"),
         createComment: record("createComment"),
         update: record("issues.update"),
       },
-      pulls: { list: listPulls, update: record("pulls.update") },
+      pulls: { list, update: record("pulls.update") },
       repos,
     },
   };
 }
 
-function closedPull(overrides = {}, sender = { type: "User" }) {
+function submissionIssue(overrides = {}) {
   return {
-    repo: REPO,
-    payload: {
-      sender,
-      pull_request: {
-        number: 38,
-        merged: false,
-        head: { ref: "submission/issue-37", repo: { full_name: "numbpill3d/mcp-radar" } },
-        ...overrides,
-      },
-    },
+    number: 37,
+    state: "open",
+    title: "[Server] X",
+    body: completeBody,
+    labels: [{ name: "server-submission" }],
+    ...overrides,
   };
 }
 
-test("closing a submission PR unmerged declines and closes its issue", async () => {
-  const github = fakeGitHub({ issue: { number: 37, state: "open" } });
-  await declineClosedPull({ github, context: closedPull(), core });
-  assert.deepEqual(github.writes.map(([name]) => name), [
-    "addLabels",
-    "createComment",
-    "issues.update",
-  ]);
+const missingRepo = {
+  get: async () => {
+    throw httpError(404);
+  },
+};
+const names = (github) => github.writes.map(([name]) => name);
+const human = { type: "User" };
+const closedPull = { number: 38, state: "closed", merged_at: null };
+
+test("a submission whose PR a maintainer closed is declined, not proposed again", async () => {
+  const github = fakeGitHub({ latestPull: closedPull, closedBy: human });
+  await run({ github, context: { repo: REPO, payload: { issue: submissionIssue() } }, core });
+  assert.deepEqual(names(github), ["addLabels", "createComment", "issues.update"]);
   assert.deepEqual(github.writes[0][1].labels, ["declined"]);
   assert.match(github.writes[1][1].body, /#38/);
   assert.equal(github.writes[2][1].issue_number, 37);
@@ -297,21 +301,32 @@ test("closing a submission PR unmerged declines and closes its issue", async () 
   assert.equal(github.writes[2][1].state_reason, "not_planned");
 });
 
-test("merges, bot closures, forks, other branches and closed issues are not declines", async () => {
-  const open = { number: 37, state: "open" };
+test("other pull request states do not decline a submission", async () => {
   const cases = [
-    [open, closedPull({ merged: true })],
-    [open, closedPull({}, { type: "Bot" })],
-    [open, closedPull({ head: { ref: "submission/issue-37", repo: { full_name: "attacker/fork" } } })],
-    [open, closedPull({ head: { ref: "feature/x", repo: { full_name: "numbpill3d/mcp-radar" } } })],
-    [{ number: 37, state: "closed" }, closedPull()],
-    [null, closedPull()],
+    { latestPull: undefined },
+    { latestPull: { ...closedPull, state: "open" }, closedBy: human },
+    { latestPull: { ...closedPull, merged_at: "2026-12-26T00:00:00Z" }, closedBy: human },
+    { latestPull: closedPull, closedBy: { type: "Bot" } },
+    { latestPull: closedPull, closedBy: null },
   ];
-  for (const [issue, context] of cases) {
-    const github = fakeGitHub({ issue });
-    await declineClosedPull({ github, context, core });
+  for (const options of cases) {
+    const github = fakeGitHub(options);
+    assert.equal(
+      await declineIfPullClosedByMaintainer({ github, repo: REPO, base: "main", issueNumber: 37, core }),
+      false,
+    );
     assert.deepEqual(github.writes, []);
   }
+});
+
+test("reopening the issue sends it through validation again", async () => {
+  // The repository lookup fails here, so reaching the reject step proves that
+  // the earlier decline was not repeated.
+  const github = fakeGitHub({ latestPull: closedPull, closedBy: human, repos: missingRepo });
+  const payload = { action: "reopened", issue: submissionIssue() };
+  await run({ github, context: { repo: REPO, payload }, core });
+  assert.deepEqual(names(github), ["addLabels", "createComment"]);
+  assert.deepEqual(github.writes[0][1].labels, ["invalid"]);
 });
 
 test("a declined submission is never proposed again, and its open PR is closed", async () => {
@@ -351,7 +366,7 @@ test("rejects a repository without a README", async () => {
       },
     },
   });
-  const issue = { number: 5, state: "open", title: "[Server] X", body: completeBody, labels: ["server-submission"] };
+  const issue = { number: 37, state: "open", title: "[Server] X", body: completeBody, labels: ["server-submission"] };
   await run({ github, context: { repo: REPO, payload: { issue } }, core });
   assert.deepEqual(github.writes.map(([name]) => name), ["addLabels", "createComment"]);
   assert.deepEqual(github.writes[0][1].labels, ["invalid"]);
