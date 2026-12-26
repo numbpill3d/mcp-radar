@@ -3,6 +3,10 @@ description: Add an MCP server to the mcp-radar directory.
 title: "[Server] "
 labels: ["server-submission"]
 body:
+  - type: markdown
+    attributes:
+      value: |
+        We list working MCP servers with a README that explains setup. Paid servers are fine if that is clear. Ads, resold AI model access and repos that say not to install them are declined. [Full rules](https://github.com/numbpill3d/mcp-radar#what-gets-listed)
   - type: input
     id: name
     attributes:
