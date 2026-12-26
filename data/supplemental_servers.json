@@ -537,5 +537,22 @@
     "stars": 30,
     "last_updated": "2026-12-24T17:59:45Z",
     "source": "supplemental"
+  },
+  {
+    "name": "SealedIn MCP",
+    "url": "https://github.com/sealedin/sealedin.github.io",
+    "description": "Private AI router with no account, email or registration, offering uncensored models and abliterated routes through an Intel TDX gateway with in-enclave TLS and encrypted requests to attested CPU/GPU environments. Remote MCP provides live model discovery, prices and docs without a key; the local sealedin-mcp npm client supports opt-in inference with a prepaid key.",
+    "category": "ai",
+    "tags": [
+      "privacy",
+      "uncensored",
+      "abliterated",
+      "no-signup",
+      "ai-router",
+      "remote-mcp"
+    ],
+    "stars": 0,
+    "last_updated": "2026-12-26T07:18:51Z",
+    "source": "supplemental"
   }
 ]
