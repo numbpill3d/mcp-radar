@@ -553,5 +553,21 @@
     "stars": 0,
     "last_updated": "2026-12-21T09:16:11Z",
     "source": "supplemental"
+  },
+  {
+    "name": "Satport",
+    "url": "https://github.com/algocracy-ai/satport-connect",
+    "description": "Remote MCP server (https://satport.app/api/mcp) to check CSV or JSON for missing values and duplicates, find APIs for PDF tables, web citations or dependency checks, and get price quotes. Checks of up to 25 rows, search and quotes need no key or wallet. Paid API calls are separate.",
+    "category": "data",
+    "tags": [
+      "csv",
+      "json",
+      "data-validation",
+      "pdf",
+      "x402"
+    ],
+    "stars": 0,
+    "last_updated": "2026-12-29T05:38:15Z",
+    "source": "supplemental"
   }
 ]
