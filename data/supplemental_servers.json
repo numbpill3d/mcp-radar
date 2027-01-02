@@ -553,5 +553,24 @@
     "stars": 0,
     "last_updated": "2026-12-21T09:16:11Z",
     "source": "supplemental"
+  },
+  {
+    "name": "biu-payment-evidence",
+    "url": "https://github.com/biubrave/x402-settlement-verifier",
+    "description": "Free, read-only remote MCP server (`https://api.usebiu.com/mcp`, Official MCP Registry `io.github.biubrave/biu`) and open-source JS/Python verifier for AI agent payments. Checks finalized Circle-native USDC & x402 settlements across two independent RPC nodes, audits x402 endpoints before signing, and verifies Solana/MPP/L402/ERC-8004 evidence with zero keys, zero wallet access, and zero funds moved.",
+    "category": "web3",
+    "tags": [
+      "x402",
+      "usdc",
+      "payments",
+      "verification",
+      "mcp",
+      "base",
+      "solana",
+      "ai-agents"
+    ],
+    "stars": 0,
+    "last_updated": "2027-01-02T10:52:40Z",
+    "source": "supplemental"
   }
 ]
