@@ -553,5 +553,20 @@
     "stars": 0,
     "last_updated": "2026-12-21T09:16:11Z",
     "source": "supplemental"
+  },
+  {
+    "name": "Agent Delegate MCP",
+    "url": "https://github.com/JACKSKYHADES0910/Agent-Delegate-MCP",
+    "description": "Local stdio server that assigns code reviews, test design and patch drafts to parallel workers while the main agent controls tool access. Live tasks require a configured worker account or API and may incur provider charges.",
+    "category": "developer-tools",
+    "tags": [
+      "agents",
+      "delegation",
+      "code-review",
+      "stdio"
+    ],
+    "stars": 3,
+    "last_updated": "2026-12-28T16:50:22Z",
+    "source": "supplemental"
   }
 ]
