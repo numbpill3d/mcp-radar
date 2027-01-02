@@ -553,5 +553,22 @@
     "stars": 0,
     "last_updated": "2026-12-21T09:16:11Z",
     "source": "supplemental"
+  },
+  {
+    "name": "TOTAME Lead Outcome Audit MCP",
+    "url": "https://github.com/biubrave/totame-mcp",
+    "description": "Python stdio MCP wrapper (PyPI v0.1.6) that compares expected and observed statuses in a caller-provided anonymised CSV through the public TOTAME HTTPS API, returning a summary and findings. It has no built-in AI model, does not connect to a CRM or independently prove delivery, and requires CSV anonymisation before upload.",
+    "category": "data",
+    "tags": [
+      "data-quality",
+      "csv",
+      "lead-audit",
+      "python",
+      "stdio",
+      "mcp"
+    ],
+    "stars": 0,
+    "last_updated": "2027-01-02T10:51:34Z",
+    "source": "supplemental"
   }
 ]
