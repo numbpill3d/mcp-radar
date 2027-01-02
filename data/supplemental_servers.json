@@ -553,5 +553,21 @@
     "stars": 0,
     "last_updated": "2026-12-21T09:16:11Z",
     "source": "supplemental"
+  },
+  {
+    "name": "VeyShell",
+    "url": "https://github.com/1atex/VeyShell",
+    "description": "Local stdio MCP server built into a Windows SSH client. Agents can run commands and upload files over SFTP on individually authorized hosts or compare results across a group of SSH connections.",
+    "category": "developer-tools",
+    "tags": [
+      "ssh",
+      "sftp",
+      "windows",
+      "devops",
+      "rust"
+    ],
+    "stars": 11,
+    "last_updated": "2026-12-28T13:16:15Z",
+    "source": "supplemental"
   }
 ]
