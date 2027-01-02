@@ -553,5 +553,21 @@
     "stars": 0,
     "last_updated": "2026-12-21T09:16:11Z",
     "source": "supplemental"
+  },
+  {
+    "name": "hfm",
+    "url": "https://github.com/wraithen0/hfm",
+    "description": "Local stdio MCP server for choosing a Hugging Face account by alias on each call to inspect models, datasets and Spaces without switching the default account. Run `uvx hfm@0.1.2 mcp --read-only` to discover the four read tools; live Hub access requires a Hugging Face account and a public OAuth app.",
+    "category": "developer-tools",
+    "tags": [
+      "huggingface",
+      "python",
+      "stdio",
+      "oauth",
+      "multi-account"
+    ],
+    "stars": 0,
+    "last_updated": "2026-12-29T08:54:43Z",
+    "source": "supplemental"
   }
 ]
